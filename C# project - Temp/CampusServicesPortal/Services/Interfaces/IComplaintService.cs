@@ -8,14 +8,20 @@ namespace CampusServicesPortal.Services.Interfaces
 {
     public interface IComplaintService
     {
-        // Files maintenance issues to tracking queues
         Task<ServiceResult<ComplaintResponseDto>> SubmitComplaintAsync(int studentId, SubmitComplaintDto request);
 
-        // Admin resolution tracker log entry adjustments
-        Task<ServiceResult<ComplaintResponseDto>> UpdateComplaintStatusAsync(int complaintId, ResolveComplaintDto request);
-
-        // Standard student logs lookups
         Task<ServiceResult<IEnumerable<ComplaintResponseDto>>> GetStudentComplaintsAsync(int studentId);
-        Task<ServiceResult<IEnumerable<ComplaintResponseDto>>> GetAllActiveComplaintsAsync();
+
+        Task<ServiceResult<IEnumerable<ComplaintResponseDto>>> GetComplaintsAsync(string? status);
+
+        Task<ServiceResult<ComplaintResponseDto>> UpdateComplaintStatusAsync(int complaintId, UpdateComplaintStatusDto request);
+
+        Task<ServiceResult<IEnumerable<ComplaintCategoryResponseDto>>> GetActiveCategoriesAsync();
+
+        Task<ServiceResult<ComplaintCategoryResponseDto>> CreateCategoryAsync(CreateComplaintCategoryDto request);
+
+        Task<ServiceResult<ComplaintCategoryResponseDto>> UpdateCategoryAsync(int categoryId, UpdateComplaintCategoryDto request);
+
+        Task<ServiceResult<bool>> DeleteCategoryAsync(int categoryId);
     }
 }

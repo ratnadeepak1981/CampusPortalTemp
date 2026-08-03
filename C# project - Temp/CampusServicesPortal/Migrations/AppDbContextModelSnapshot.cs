@@ -55,7 +55,7 @@ namespace CampusServicesPortal.Migrations
 
                     b.HasIndex("StudentId");
 
-                    b.ToTable("CertificateRequests");
+                    b.ToTable("CertificateRequests", (string)null);
 
                     b.HasData(
                         new
@@ -96,7 +96,7 @@ namespace CampusServicesPortal.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("CertificateTypes");
+                    b.ToTable("CertificateTypes", (string)null);
 
                     b.HasData(
                         new
@@ -156,7 +156,7 @@ namespace CampusServicesPortal.Migrations
 
                     b.HasIndex("StudentId");
 
-                    b.ToTable("Complaints");
+                    b.ToTable("Complaints", (string)null);
 
                     b.HasData(
                         new
@@ -198,7 +198,7 @@ namespace CampusServicesPortal.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("ComplaintCategories");
+                    b.ToTable("ComplaintCategories", (string)null);
 
                     b.HasData(
                         new
@@ -254,7 +254,7 @@ namespace CampusServicesPortal.Migrations
 
                     b.HasIndex("VenueId");
 
-                    b.ToTable("Events");
+                    b.ToTable("Events", (string)null);
 
                     b.HasData(
                         new
@@ -317,7 +317,7 @@ namespace CampusServicesPortal.Migrations
 
                     b.HasIndex("StudentId");
 
-                    b.ToTable("EventRegistrations");
+                    b.ToTable("EventRegistrations", (string)null);
                 });
 
             modelBuilder.Entity("CampusServicesPortal.Models.Faculty", b =>
@@ -338,7 +338,7 @@ namespace CampusServicesPortal.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Faculties");
+                    b.ToTable("Faculties", (string)null);
 
                     b.HasData(
                         new
@@ -401,7 +401,7 @@ namespace CampusServicesPortal.Migrations
 
                     b.HasIndex("StudentId");
 
-                    b.ToTable("FeePayments");
+                    b.ToTable("FeePayments", (string)null);
 
                     b.HasData(
                         new
@@ -462,7 +462,7 @@ namespace CampusServicesPortal.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("FeeTypes");
+                    b.ToTable("FeeTypes", (string)null);
 
                     b.HasData(
                         new
@@ -505,7 +505,7 @@ namespace CampusServicesPortal.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Hostels");
+                    b.ToTable("Hostels", (string)null);
 
                     b.HasData(
                         new
@@ -561,7 +561,7 @@ namespace CampusServicesPortal.Migrations
 
                     b.HasIndex("StudentId");
 
-                    b.ToTable("HostelApplications");
+                    b.ToTable("HostelApplications", (string)null);
 
                     b.HasData(
                         new
@@ -616,7 +616,7 @@ namespace CampusServicesPortal.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Labs");
+                    b.ToTable("Labs", (string)null);
 
                     b.HasData(
                         new
@@ -680,7 +680,7 @@ namespace CampusServicesPortal.Migrations
 
                     b.HasIndex("StudentId");
 
-                    b.ToTable("LabBookings");
+                    b.ToTable("LabBookings", (string)null);
                 });
 
             modelBuilder.Entity("CampusServicesPortal.Models.LabSeat", b =>
@@ -712,7 +712,7 @@ namespace CampusServicesPortal.Migrations
 
                     b.HasIndex("LabId");
 
-                    b.ToTable("LabSeats");
+                    b.ToTable("LabSeats", (string)null);
 
                     b.HasData(
                         new
@@ -784,7 +784,7 @@ namespace CampusServicesPortal.Migrations
 
                     b.HasIndex("StudentId");
 
-                    b.ToTable("Notifications");
+                    b.ToTable("Notifications", (string)null);
 
                     b.HasData(
                         new
@@ -833,7 +833,7 @@ namespace CampusServicesPortal.Migrations
 
                     b.HasIndex("StudentId");
 
-                    b.ToTable("PasswordResetTokens");
+                    b.ToTable("PasswordResetTokens", (string)null);
                 });
 
             modelBuilder.Entity("CampusServicesPortal.Models.Room", b =>
@@ -862,7 +862,7 @@ namespace CampusServicesPortal.Migrations
 
                     b.HasIndex("HostelId");
 
-                    b.ToTable("Rooms");
+                    b.ToTable("Rooms", (string)null);
 
                     b.HasData(
                         new
@@ -941,7 +941,7 @@ namespace CampusServicesPortal.Migrations
                     b.HasIndex("UserId")
                         .IsUnique();
 
-                    b.ToTable("Students");
+                    b.ToTable("Students", (string)null);
 
                     b.HasData(
                         new
@@ -1002,7 +1002,7 @@ namespace CampusServicesPortal.Migrations
                     b.HasIndex("IndexNumber")
                         .IsUnique();
 
-                    b.ToTable("StudentMasterLists");
+                    b.ToTable("StudentMasterLists", (string)null);
 
                     b.HasData(
                         new
@@ -1041,7 +1041,7 @@ namespace CampusServicesPortal.Migrations
 
                     b.HasKey("SettingKey");
 
-                    b.ToTable("SystemSettings");
+                    b.ToTable("SystemSettings", (string)null);
 
                     b.HasData(
                         new
@@ -1085,7 +1085,7 @@ namespace CampusServicesPortal.Migrations
                     b.HasIndex("Email")
                         .IsUnique();
 
-                    b.ToTable("Users");
+                    b.ToTable("Users", (string)null);
 
                     b.HasData(
                         new
@@ -1152,7 +1152,7 @@ namespace CampusServicesPortal.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Venues");
+                    b.ToTable("Venues", (string)null);
 
                     b.HasData(
                         new

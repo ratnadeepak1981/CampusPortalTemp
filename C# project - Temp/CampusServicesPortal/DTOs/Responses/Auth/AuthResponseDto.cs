@@ -1,4 +1,6 @@
-﻿namespace CampusServicesPortal.DTOs.Responses.Auth
+﻿using CampusServicesPortal.DTOs.Responses.Student;
+
+namespace CampusServicesPortal.DTOs.Responses.Auth
 {
     public class AuthResponseDto
     {

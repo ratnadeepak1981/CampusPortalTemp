@@ -4,9 +4,9 @@ using System.Security.Claims;
 using System.Threading.Tasks;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using CampusServicesPortal.DTOs.Requests.Hostel;
 using CampusServicesPortal.DTOs.Responses.Hostel;
 using CampusServicesPortal.Services.Interfaces;
+using CampusServicesPortal.DTOs.Requests.Hostel.Application;
 
 namespace CampusServicesPortal.Controllers
 {
@@ -31,7 +31,7 @@ namespace CampusServicesPortal.Controllers
         }
 
         // PUT /api/hostel-applications/{id}/status — Admin: Approve or reject an allocation request [PDF: 0.1.7, 0.1.18]
-       // [Authorize(Roles = "Admin")]
+        [Authorize(Roles = "Admin")]
         [HttpPut("{id}/status")]
         public async Task<IActionResult> UpdateStatus(int id, [FromBody] UpdateHostelStatusDto request)
         {
@@ -40,7 +40,7 @@ namespace CampusServicesPortal.Controllers
         }
 
         // PUT /api/hostel-applications/{id}/assign-room — Admin: Allocate a room number (Rule #3) [PDF: 0.1.7, 0.1.18]
-       // [Authorize(Roles = "Admin")]
+        [Authorize(Roles = "Admin")]
         [HttpPut("{id}/assign-room")]
         public async Task<IActionResult> AssignRoom(int id, [FromBody] AssignRoomDto request)
         {
@@ -58,7 +58,7 @@ namespace CampusServicesPortal.Controllers
         }
 
         // GET /api/hostel-applications/pending — Admin: Review outstanding workloads [PDF: 0.1.7]
-       // [Authorize(Roles = "Admin")]
+        [Authorize(Roles = "Admin")]
         [HttpGet("pending")]
         public async Task<IActionResult> GetPendingApplications()
         {
@@ -72,7 +72,6 @@ namespace CampusServicesPortal.Controllers
         private int GetCurrentStudentId()
         {
 
-            /* Uncomment once you are ready to enable token-based authentication
             var nameIdentifierClaim = User.FindFirst(ClaimTypes.NameIdentifier)?.Value;
             if (string.IsNullOrEmpty(nameIdentifierClaim) || !int.TryParse(nameIdentifierClaim, out int studentId))
             {
@@ -84,10 +83,7 @@ namespace CampusServicesPortal.Controllers
                 throw new UnauthorizedAccessException("Identity verification failed. Invalid student token context.");
             }
             return studentId;
-            */
-
-            // FORCE RETURN 1 TO BYPASS JWT TOKEN CHECKS FOR LOCAL SWAGGER TESTING
-            return 1;
+           
 
         }
     }

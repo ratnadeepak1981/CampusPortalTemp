@@ -10,7 +10,7 @@ using CampusServicesPortal.Services.Interfaces;
 
 namespace CampusServicesPortal.Controllers
 {
-    //[Authorize]
+    [Authorize]
     [Route("api/billing")]
     public class BillingController : BaseApiController
     {
@@ -40,7 +40,7 @@ namespace CampusServicesPortal.Controllers
         }
 
         // POST /api/billing/fees/assign — Admin: Allocate standard fees (Single or Faculty Bulk Run) [PDF: 0.1.15]
-        //[Authorize(Roles = "Admin")]
+        [Authorize(Roles = "Admin")]
         [HttpPost("fees/assign")]
         public async Task<IActionResult> AssignFee([FromBody] AssignFeeDto request)
         {
@@ -49,7 +49,7 @@ namespace CampusServicesPortal.Controllers
         }
 
         // POST /api/billing/fines — Admin: Log a laboratory fine sanction track [PDF: 0.1.16]
-       // [Authorize(Roles = "Admin")]
+        [Authorize(Roles = "Admin")]
         [HttpPost("fines")]
         public async Task<IActionResult> IssueFine([FromBody] GenerateLabFineDto request)
         {
@@ -59,8 +59,12 @@ namespace CampusServicesPortal.Controllers
 
         private int GetCurrentStudentId()
         {
-            // FORCE RETURN 1 TO BYPASS JWT CLAIMS FOR LOCAL SWAGGER TESTING
-            return 1;
+            // Extracts the claims identity payload mapped by your Token Validation middleware [PDF: 0.1.2]
+            var claim = User.FindFirst(ClaimTypes.NameIdentifier);
+            if (claim == null)
+                throw new UnauthorizedAccessException("Claim identity configuration error: User is not authenticated.");
+
+            return int.Parse(claim.Value);
         }
     }
 }

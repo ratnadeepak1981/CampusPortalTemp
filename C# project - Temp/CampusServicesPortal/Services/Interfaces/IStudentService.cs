@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
 using System.Threading.Tasks;
 using CampusServicesPortal.DTOs.Requests.Student;
-using CampusServicesPortal.DTOs.Responses.Auth;
+using CampusServicesPortal.DTOs.Responses.Student;
 using CampusServicesPortal.Models;
 using CampusServicesPortal.Wrappers;
 

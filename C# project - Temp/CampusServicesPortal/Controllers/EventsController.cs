@@ -10,7 +10,7 @@ using CampusServicesPortal.Services.Interfaces;
 
 namespace CampusServicesPortal.Controllers
 {
-    //[Authorize]
+    [Authorize]
     [Route("api/events")]
     public class EventsController : BaseApiController
     {
@@ -59,9 +59,7 @@ namespace CampusServicesPortal.Controllers
 
         private int GetCurrentStudentId()
         {
-            /* uncomment when Jwt enabled
-             * 
-             * 
+            
             var nameIdentifierClaim = User.FindFirst(ClaimTypes.NameIdentifier)?.Value;
             if (string.IsNullOrEmpty(nameIdentifierClaim) || !int.TryParse(nameIdentifierClaim, out int studentId))
             {
@@ -73,8 +71,7 @@ namespace CampusServicesPortal.Controllers
                 throw new UnauthorizedAccessException("Identity verification failed. Invalid student token context.");
             }
             return studentId;
-            */
-            return 1;
+          
         }
     }
 }

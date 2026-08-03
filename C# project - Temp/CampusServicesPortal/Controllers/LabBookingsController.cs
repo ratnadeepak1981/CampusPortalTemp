@@ -9,7 +9,7 @@ using CampusServicesPortal.Services.Interfaces;
 
 namespace CampusServicesPortal.Controllers
 {
-    //[Authorize]
+    [Authorize]
     [Route("api/labbookings")] // Enforces mandatory attribute routing for the ApiController engine
     public class LabBookingsController : BaseApiController
     {
@@ -53,9 +53,7 @@ namespace CampusServicesPortal.Controllers
         private int GetCurrentStudentId()
         {
             
-            /*uncomment when jwt enabled.
-             * 
-             * 
+           
             var nameIdentifierClaim = User.FindFirst(ClaimTypes.NameIdentifier)?.Value;
 
             if (string.IsNullOrEmpty(nameIdentifierClaim) || !int.TryParse(nameIdentifierClaim, out int studentId))
@@ -70,9 +68,8 @@ namespace CampusServicesPortal.Controllers
             }
 
             return studentId;
-            */
-
-            return 1;
+          
+            
         }
     }
 }

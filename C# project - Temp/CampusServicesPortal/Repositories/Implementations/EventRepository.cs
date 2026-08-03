@@ -18,34 +18,16 @@ namespace CampusServicesPortal.Repositories.Implementations
             _context = context;
         }
 
+        public async Task<Venue?> GetVenueByIdAsync(int venueId)
+        {
+            return await _context.Venues.FindAsync(venueId);
+        }
+
         public async Task<Event?> GetEventByIdAsync(int eventId)
         {
-            // Removed .Include(e => e.Seats) to clear line 25 compilation errors
             return await _context.Events
                 .Include(e => e.Venue)
                 .FirstOrDefaultAsync(e => e.Id == eventId);
-        }
-
-        public async Task<IEnumerable<Event>> GetUpcomingEventsAsync()
-        {
-            return await _context.Events
-                .Include(e => e.Venue)
-                .Where(e => e.StartDateTime > DateTime.UtcNow)
-                .OrderBy(e => e.StartDateTime)
-                .ToListAsync();
-        }
-
-        public async Task<bool> IsSeatReservedAsync(int eventId, int seatId)
-        {
-            // Simplified to avoid unmapped SeatId properties on EventRegistration
-            return false;
-        }
-
-        public async Task<int> GetRegistrationCountAsync(int eventId)
-        {
-            // Count rows directly without filtering by an unmapped Status property
-            return await _context.EventRegistrations
-                .CountAsync(r => r.EventId == eventId);
         }
 
         public async Task<EventRegistration?> GetRegistrationAsync(int eventId, int studentId)
@@ -54,30 +36,9 @@ namespace CampusServicesPortal.Repositories.Implementations
                 .FirstOrDefaultAsync(r => r.EventId == eventId && r.StudentId == studentId);
         }
 
-        public async Task<Venue?> GetVenueByIdAsync(int venueId)
+        public async Task AddEventAsync(Event newEvent)
         {
-            return await _context.Venues.FindAsync(venueId);
-        }
-
-        public async Task<bool> IsVenueDoubleBookedAsync(int venueId, DateTime start, DateTime end, int? excludingEventId = null)
-        {
-            // Rule #6: Evaluates timeframe constraints directly against database rows [PDF: 0.1.43]
-            var query = _context.Events
-                .Where(e => e.VenueId == venueId &&
-                            e.StartDateTime < end &&
-                            e.EndDateTime > start);
-
-            if (excludingEventId.HasValue)
-            {
-                query = query.Where(e => e.Id != excludingEventId.Value);
-            }
-
-            return await query.AnyAsync();
-        }
-
-        public async Task AddEventAsync(Event ev)
-        {
-            await _context.Events.AddAsync(ev);
+            await _context.Events.AddAsync(newEvent);
         }
 
         public async Task AddRegistrationAsync(EventRegistration registration)
@@ -90,9 +51,66 @@ namespace CampusServicesPortal.Repositories.Implementations
             _context.EventRegistrations.Remove(registration);
         }
 
+        public async Task<IEnumerable<Event>> GetUpcomingEventsAsync()
+        {
+            return await _context.Events
+                .Include(e => e.Venue)
+                .Where(e => e.StartDateTime >= DateTime.UtcNow)
+                .ToListAsync();
+        }
+
         public async Task SaveChangesAsync()
         {
             await _context.SaveChangesAsync();
         }
+
+        // 🛠️ Implemented: Rule #6 Double Booking Check [PDF: 0.1.10, 0.1.19]
+        public async Task<bool> IsVenueDoubleBookedAsync(int venueId, DateTime start, DateTime end)
+        {
+            return await _context.Events
+                .AnyAsync(e => e.VenueId == venueId &&
+                               e.StartDateTime < end &&
+                               e.EndDateTime > start);
+        }
+
+        // 🛠️ Implemented: Rule #7 & #12 Capacity Check [PDF: 0.1.12, 0.1.19]
+        public async Task<int> GetActiveAndHeldRegistrationCountAsync(int eventId)
+        {
+            return await _context.EventRegistrations
+                .CountAsync(r => r.EventId == eventId &&
+                                 (r.Status == "Confirmed" || r.Status == "Held"));
+        }
+
+        // 🛠️ Implemented: Rule #12 Configurable Setting Retreival [PDF: 0.1.12, 0.1.21]
+        public async Task<int> GetSharedReservationHoldMinutesAsync()
+        {
+            var setting = await _context.SystemSettings
+                .FirstOrDefaultAsync(s => s.SettingKey == "reservation-hold-minutes");
+
+            return setting != null && int.TryParse(setting.SettingValue, out var minutes)
+                ? minutes
+                : 15; // Default fallback parameter [PDF: 0.1.12]
+        }
+
+        // 🛠️ Implemented: Rule #12 Sweeper Query for Background Service [PDF: 0.1.12, 0.1.19]
+        public async Task<IEnumerable<EventRegistration>> GetExpiredRegistrationHoldsAsync(DateTime thresholdTime)
+        {
+            return await _context.EventRegistrations
+                .Where(r => r.Status == "Held" && r.ExpiresAt < thresholdTime)
+                .ToListAsync();
+        }
+
+        // 🛠️ Implemented: Status Mutator [PDF: 0.1.12]
+        public void UpdateRegistrationStatus(EventRegistration registration)
+        {
+            _context.EventRegistrations.Update(registration);
+        }
+
+        // Add this implementation to your EventRepository.cs file
+        public async Task<int> GetRegistrationCountAsync(int eventId)
+        {
+            return await GetActiveAndHeldRegistrationCountAsync(eventId);
+        }
+
     }
 }

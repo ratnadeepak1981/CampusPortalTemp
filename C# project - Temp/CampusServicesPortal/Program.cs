@@ -1,9 +1,16 @@
-
+﻿using CampusServicesPortal.Application.Interfaces.Repositories;
 using CampusServicesPortal.Data;
+using CampusServicesPortal.Infrastructure.Repositories;
+using CampusServicesPortal.Repositories;
+using CampusServicesPortal.Repositories.Implementations;
+using CampusServicesPortal.Repositories.Interfaces;
+using CampusServicesPortal.Services;
 using CampusServicesPortal.Services.Implementations;
+using CampusServicesPortal.Services.Interfaces;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
+using Microsoft.OpenApi.Models;
 using System.Text;
 
 namespace CampusServicesPortal
@@ -14,40 +21,122 @@ namespace CampusServicesPortal
         {
             var builder = WebApplication.CreateBuilder(args);
 
-            // Add services to the container.
+            // Temporary hash generator tool:
+            var testHash = BCrypt.Net.BCrypt.HashPassword("123");
+            Console.WriteLine($"YOUR_GENERATED_HASH_IS: {testHash}");
 
+            // Add services to the container.
             builder.Services.AddControllers();
-            // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
             builder.Services.AddEndpointsApiExplorer();
-            builder.Services.AddSwaggerGen();
+
+            // 🛠️ Configured: Rich Swagger UI with active Bearer Token Security Locking [PDF: 0.1.20]
+            builder.Services.AddSwaggerGen(c =>
+            {
+                c.SwaggerDoc("v1", new OpenApiInfo { Title = "Campus Services Portal API", Version = "v1" });
+
+                c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
+                {
+                    Description = "JWT Authorization header using the Bearer scheme. Example: \"Bearer {token}\"",
+                    Name = "Authorization",
+                    In = ParameterLocation.Header,
+                    Type = SecuritySchemeType.ApiKey,
+                    Scheme = "Bearer"
+                });
+
+                c.AddSecurityRequirement(new OpenApiSecurityRequirement
+                {
+                    {
+                        new OpenApiSecurityScheme
+                        {
+                            Reference = new OpenApiReference
+                            {
+                                Type = ReferenceType.SecurityScheme,
+                                Id = "Bearer"
+                            }
+                        },
+                        Array.Empty<string>()
+                    }
+                });
+            });
 
             builder.Services.AddDbContext<AppDbContext>(options =>
-            options.UseSqlServer(builder.Configuration.GetConnectionString("CampusServicesPortalConnection")));
+                options.UseSqlServer(builder.Configuration.GetConnectionString("CampusServicesPortalConnection")));
 
-            // Add these lines to map your Module 1 Interfaces to their Implementation classes
-            builder.Services.AddScoped<CampusServicesPortal.Repositories.Interfaces.IStudentRepository, CampusServicesPortal.Repositories.Implementations.StudentRepository>();
-            builder.Services.AddScoped<CampusServicesPortal.Services.Interfaces.IStudentService, CampusServicesPortal.Services.Implementations.StudentService>();
+            // Core Identity Service & Repository Registrations
+            builder.Services.AddScoped<IAuthRepository, AuthRepository>();
+            builder.Services.AddScoped<IAuthService, AuthService>();
 
-            // Add these Dependency Injection registrations inside Program.cs
-            builder.Services.AddScoped<CampusServicesPortal.Repositories.Interfaces.ILabRepository, CampusServicesPortal.Repositories.LabRepository>();
-            builder.Services.AddScoped<CampusServicesPortal.Services.Interfaces.ILabService, CampusServicesPortal.Services.LabService>();
-
-            // Add these Dependency Injection registrations inside Program.cs
-            builder.Services.AddScoped<CampusServicesPortal.Repositories.Interfaces.IEventRepository, CampusServicesPortal.Repositories.Implementations.EventRepository>();
-            builder.Services.AddScoped<CampusServicesPortal.Services.Interfaces.IEventService, CampusServicesPortal.Services.Implementations.EventService>();
-
-            builder.Services.AddScoped<CampusServicesPortal.Repositories.Interfaces.IHostelRepository, CampusServicesPortal.Repositories.Implementations.HostelRepository>();
-            builder.Services.AddScoped<CampusServicesPortal.Services.Interfaces.IHostelService, CampusServicesPortal.Services.Implementations.HostelService>();
-
-            builder.Services.AddScoped<CampusServicesPortal.Repositories.Interfaces.IBillingRepository, CampusServicesPortal.Repositories.Implementations.BillingRepository>();
-            builder.Services.AddScoped<CampusServicesPortal.Services.Interfaces.IBillingService, CampusServicesPortal.Services.Implementations.BillingService>();
+            // Module 1: Student Records Registrations
+            builder.Services.AddScoped<IStudentRepository, StudentRepository>();
+            builder.Services.AddScoped<IStudentService, StudentService>();
 
 
+
+
+            // Module 2: Hostel Administrative Management Registrations
+            builder.Services.AddScoped<IHostelManagementRepository, HostelManagementRepository>();
+            builder.Services.AddScoped<IHostelManagementService, HostelManagementService>();
+
+            // Module 2: Hostel Management Registrations [PDF: 0.1.6]
+
+            builder.Services.AddScoped<IHostelRepository, HostelRepository>();
+            builder.Services.AddScoped<IHostelService, HostelService>();
+
+            // Module 3: Lab Reservations Registrations [PDF: 0.1.8]
+            builder.Services.AddScoped<ILabRepository, LabRepository>();
+            builder.Services.AddScoped<ILabService, LabService>();
+
+            // Module 4: Event Scheduling Registrations [PDF: 0.1.9]
+            builder.Services.AddScoped<IEventRepository, EventRepository>();
+            builder.Services.AddScoped<IEventService, EventService>();
+
+            // Module 7: Fees and Collections Billing Registrations [PDF: 0.1.14]
+            builder.Services.AddScoped<IBillingRepository, BillingRepository>();
+            builder.Services.AddScoped<IBillingService, BillingService>();
+
+
+            // Register Faculty Module Mappings
+            builder.Services.AddScoped<IFacultyRepository, FacultyRepository>();
+            builder.Services.AddScoped<IFacultyService, FacultyService>();
+
+            // Register Certificate Type Module Mappings [INDEX: 0.1.17]
+            builder.Services.AddScoped<ICertificateTypeRepository, CertificateTypeRepository>();
+            builder.Services.AddScoped<ICertificateTypeService, CertificateTypeService>();
+
+
+            // Register Module 8: Notifications Engine Dependency Components
+            builder.Services.AddScoped<INotificationRepository, NotificationRepository>();
+            builder.Services.AddScoped<INotificationService, NotificationService>();
+
+
+            // Module 5: Complaint Management
+            builder.Services.AddScoped<
+                CampusServicesPortal.Repositories.Interfaces.IComplaintRepository,
+                CampusServicesPortal.Repositories.Implementations.ComplaintRepository>();
+
+            builder.Services.AddScoped<
+                CampusServicesPortal.Services.Interfaces.IComplaintService,
+                CampusServicesPortal.Services.Implementations.ComplaintService>();
+
+            // Module 6: Certificate Requests
+            builder.Services.AddScoped<
+                CampusServicesPortal.Repositories.Interfaces.ICertificateRepository,
+                CampusServicesPortal.Repositories.Implementations.CertificateRepository>();
+
+            builder.Services.AddScoped<
+                CampusServicesPortal.Services.Interfaces.ICertificateService,
+                CampusServicesPortal.Services.Implementations.CertificateService>();
+
+
+            // Module 3 & 4 Hold Sweeper Daemon Worker [PDF: 0.1.12, 0.1.19]
             builder.Services.AddHostedService<BookingExpiryWorker>();
 
 
+            // 🛠️ Staging Gate: Uncomment this line later to activate global crash interceptor track
 
-            // 1. Add Authentication Services
+            // app.UseMiddleware<ExceptionHandlingMiddleware>();
+
+            // Configure Token Verification Parameters [PDF: 0.1.2, 0.1.18]
             builder.Services.AddAuthentication(options =>
             {
                 options.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
@@ -61,12 +150,11 @@ namespace CampusServicesPortal
                     ValidateAudience = true,
                     ValidateLifetime = true,
                     ValidateIssuerSigningKey = true,
-                    ValidIssuer = "CampusServicesPortal", // Change to match your JWT service configuration issuer
-                    ValidAudience = "CampusServicesPortalStudents",
-                    IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes("YourSuperSecretKeyWithAtLeast32CharactersHere!"))
+                    ValidIssuer = builder.Configuration["Jwt:Issuer"], // 🛠️ Fixed to read from appsettings
+                    ValidAudience = builder.Configuration["Jwt:Audience"], // 🛠️ Fixed to read from appsettings
+                    IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(builder.Configuration["Jwt:Key"])) // 🛠️ Dynamic key matching AuthService
                 };
             });
-
 
 
             var app = builder.Build();
@@ -80,8 +168,9 @@ namespace CampusServicesPortal
 
             app.UseHttpsRedirection();
 
+            // 🛠️ Fixed Order: UseAuthentication MUST be configured ahead of UseAuthorization middleware
+            app.UseAuthentication();
             app.UseAuthorization();
-
 
             app.MapControllers();
 

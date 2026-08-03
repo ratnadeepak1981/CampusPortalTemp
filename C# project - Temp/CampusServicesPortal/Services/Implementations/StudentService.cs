@@ -1,6 +1,6 @@
 ﻿using CampusServicesPortal.DTOs.Requests.Auth;
 using CampusServicesPortal.DTOs.Requests.Student;
-using CampusServicesPortal.DTOs.Responses.Auth;
+using CampusServicesPortal.DTOs.Responses.Student;
 using CampusServicesPortal.Models;
 using CampusServicesPortal.Repositories.Interfaces;
 using CampusServicesPortal.Services.Interfaces;

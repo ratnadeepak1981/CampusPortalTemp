@@ -2,8 +2,8 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
-using CampusServicesPortal.DTOs.Requests.Hostel;
-using CampusServicesPortal.DTOs.Responses.Hostel;
+using CampusServicesPortal.DTOs.Requests.Hostel.Application;
+using CampusServicesPortal.DTOs.Responses.Hostel.Application;
 using CampusServicesPortal.Models;
 using CampusServicesPortal.Repositories.Interfaces;
 using CampusServicesPortal.Services.Interfaces;

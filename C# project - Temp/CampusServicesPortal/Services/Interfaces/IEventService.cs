@@ -19,5 +19,9 @@ namespace CampusServicesPortal.Services.Interfaces
 
         // Fetches active schedules
         Task<ServiceResult<IEnumerable<EventResponseDto>>> GetAvailableEventsAsync();
+
+        Task ProcessExpiredHoldsAsync();
+
+
     }
 }

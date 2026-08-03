@@ -11,6 +11,7 @@ public class Hostel
     [MaxLength(100)]
     public required string Name { get; set; }
 
+
     // Hard-deleting blocks if active dependencies exist, otherwise toggled to false (BRD Module 2)
     public bool IsActive { get; set; } = true;
 

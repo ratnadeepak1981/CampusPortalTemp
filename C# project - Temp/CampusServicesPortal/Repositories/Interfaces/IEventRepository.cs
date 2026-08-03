@@ -1,4 +1,5 @@
-﻿using System.Collections.Generic;
+﻿using System;
+using System.Collections.Generic;
 using System.Threading.Tasks;
 using CampusServicesPortal.Models;
 
@@ -6,26 +7,22 @@ namespace CampusServicesPortal.Repositories.Interfaces
 {
     public interface IEventRepository
     {
-        // === Event Core Queries ===
+        Task<Venue?> GetVenueByIdAsync(int venueId);
+        Task<bool> IsVenueDoubleBookedAsync(int venueId, DateTime start, DateTime end);
         Task<Event?> GetEventByIdAsync(int eventId);
-        Task<IEnumerable<Event>> GetUpcomingEventsAsync();
-
-        // === Seat & Allocation Validation ===
-        Task<bool> IsSeatReservedAsync(int eventId, int seatId);
-        Task<int> GetRegistrationCountAsync(int eventId);
         Task<EventRegistration?> GetRegistrationAsync(int eventId, int studentId);
-
-        // === Mutation State Trackers ===
-        Task AddEventAsync(Event ev);
+        Task AddEventAsync(Event newEvent);
         Task AddRegistrationAsync(EventRegistration registration);
         void RemoveRegistration(EventRegistration registration);
-
-        // === Venue Overlap & Capacity Guards (BRD Rule #6 & #13) ===
-        Task<Venue?> GetVenueByIdAsync(int venueId);
-        Task<bool> IsVenueDoubleBookedAsync(int venueId, DateTime start, DateTime end, int? excludingEventId = null);
-
-
-        // === Context State Push ===
+        Task<IEnumerable<Event>> GetUpcomingEventsAsync();
         Task SaveChangesAsync();
+
+        // Added: Missing method contracts required to satisfy updated EventService dependencies [PDF: 0.1.12, 0.1.19]
+        Task<int> GetActiveAndHeldRegistrationCountAsync(int eventId);
+        Task<int> GetSharedReservationHoldMinutesAsync();
+        Task<IEnumerable<EventRegistration>> GetExpiredRegistrationHoldsAsync(DateTime thresholdTime);
+        void UpdateRegistrationStatus(EventRegistration registration);
+
+        Task<int> GetRegistrationCountAsync(int eventId);
     }
 }

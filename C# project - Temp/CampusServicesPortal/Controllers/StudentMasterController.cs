@@ -17,7 +17,7 @@ namespace CampusServicesPortal.Controllers
             _studentService = studentService;
         }
 
-        // GET /api/student-master/{indexNumber} [BRD Page 4]
+        //GET /api/student-master/{indexNumber} [BRD Page 4]
         [HttpGet("{indexNumber}")]
         public async Task<IActionResult> VerifyIndexNumber(string indexNumber)
         {
@@ -27,7 +27,7 @@ namespace CampusServicesPortal.Controllers
 
         // GET /api/student-master?search= [BRD Page 4]
         [HttpGet]
-        //[Authorize(Roles = "Admin")]
+        [Authorize(Roles = "Admin")]
         public async Task<IActionResult> SearchMasterList([FromQuery] string? search)
         {
             var result = await _studentService.SearchMasterRecordsAsync(search);
@@ -36,7 +36,7 @@ namespace CampusServicesPortal.Controllers
 
         // POST /api/student-master/import [BRD Page 4]
         [HttpPost("import")]
-       // [Authorize(Roles = "Admin")]
+        [Authorize(Roles = "Admin")]
         public async Task<IActionResult> BulkImportMasterList(IFormFile file)
         {
             var result = await _studentService.BulkImportMasterRecordsAsync(file);

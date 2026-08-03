@@ -13,6 +13,8 @@ namespace CampusServicesPortal.Services.Interfaces
         // Rule: Single-use confirmation gate that sets EmailVerified to true
         Task<ServiceResult<bool>> VerifyEmailAsync(VerifyEmailRequestDto request);
 
+        Task<ServiceResult<bool>> ResendVerificationEmailAsync(ResendVerificationRequestDto request);
+
         // Rule: Generates a short-lived cryptographically secure link string if the user profile matches
         Task<ServiceResult<object>> ForgotPasswordAsync(ForgotPasswordRequestDto request);
 
@@ -24,5 +26,7 @@ namespace CampusServicesPortal.Services.Interfaces
 
         // Rule: Applies the soft deletion timestamp flag and prevents future portal sign-ins
         Task<ServiceResult<object>> DeactivateAccountAsync(int studentId);
+
+        Task<ServiceResult<object>> ReactivateAccountAsync(int studentId);
     }
 }

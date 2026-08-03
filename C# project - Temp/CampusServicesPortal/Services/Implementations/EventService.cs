@@ -141,5 +141,20 @@ namespace CampusServicesPortal.Services.Implementations
                 UsesReservedSeating = false // Default fallback until schema extends [PDF: 0.1.12]
             };
         }
+
+        // Inside EventService.cs - Ensure 'public' modifier is explicitly written
+        public async Task ProcessExpiredHoldsAsync()
+        {
+            var expiredHolds = await _eventRepository.GetExpiredRegistrationHoldsAsync(DateTime.UtcNow);
+            if (expiredHolds.Any())
+            {
+                foreach (var hold in expiredHolds)
+                {
+                    hold.Status = "Expired";
+                    _eventRepository.UpdateRegistrationStatus(hold);
+                }
+                await _eventRepository.SaveChangesAsync();
+            }
+        }
     }
 }

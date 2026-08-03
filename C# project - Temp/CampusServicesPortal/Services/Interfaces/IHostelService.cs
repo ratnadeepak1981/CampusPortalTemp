@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
 using System.Threading.Tasks;
-using CampusServicesPortal.DTOs.Requests.Hostel;
-using CampusServicesPortal.DTOs.Responses.Hostel;
+using CampusServicesPortal.DTOs.Requests.Hostel.Application;
+using CampusServicesPortal.DTOs.Responses.Hostel.Application;
 using CampusServicesPortal.Wrappers;
 
 namespace CampusServicesPortal.Services.Interfaces

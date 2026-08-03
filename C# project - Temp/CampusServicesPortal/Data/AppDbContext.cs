@@ -56,7 +56,7 @@ namespace CampusServicesPortal.Data
             // --- MODULE 1 RULES (Student Profile & Unified Auth) ---
             modelBuilder.Entity<User>().HasIndex(u => u.Email).IsUnique();
             modelBuilder.Entity<StudentMasterList>().HasIndex(s => s.IndexNumber).IsUnique();
-            modelBuilder.Entity<Student>().HasIndex(s => s.IndexNumber).IsUnique();
+           // modelBuilder.Entity<Student>().HasIndex(s => s.IndexNumber).IsUnique();
 
             // 1-to-1 Relationship mapping linking active Students back to their security User profile
             modelBuilder.Entity<Student>()

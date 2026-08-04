@@ -1,0 +1,1731 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\services\\implementations\\bookingexpiryworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:services\\implementations\\bookingexpiryworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\services\\interfaces\\ieventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:services\\interfaces\\ieventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\repositories\\implementations\\eventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:repositories\\implementations\\eventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\repositories\\interfaces\\ieventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:repositories\\interfaces\\ieventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\services\\implementations\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:services\\implementations\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\requests\\billing\\updatefinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\requests\\billing\\updatefinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\repositories\\interfaces\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:repositories\\interfaces\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\repositories\\implementations\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:repositories\\implementations\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\requests\\hostel\\submithostelapplicationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\requests\\hostel\\submithostelapplicationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\services\\implementations\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:services\\implementations\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\services\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:services\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\responses\\auth\\deactivationcheckresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\responses\\auth\\deactivationcheckresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\responses\\student\\studentprofileresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\responses\\student\\studentprofileresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\responses\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\responses\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\services\\implementations\\billingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:services\\implementations\\billingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\repositories\\implementations\\billingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:repositories\\implementations\\billingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\repositories\\interfaces\\ibillingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:repositories\\interfaces\\ibillingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\controllers\\billingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:controllers\\billingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\services\\implementations\\labservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:services\\implementations\\labservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\requests\\billing\\generatelabfinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\requests\\billing\\generatelabfinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\requests\\billing\\assignfeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\requests\\billing\\assignfeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\services\\interfaces\\ibillingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:services\\interfaces\\ibillingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\responses\\billing\\feepaymentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\responses\\billing\\feepaymentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\models\\feepayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:models\\feepayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\models\\feetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:models\\feetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\controllers\\hostelapplicationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:controllers\\hostelapplicationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\services\\implementations\\hostelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:services\\implementations\\hostelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\responses\\hostel\\hostelapplicationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\responses\\hostel\\hostelapplicationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\services\\interfaces\\ihostelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:services\\interfaces\\ihostelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\repositories\\implementations\\hostelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:repositories\\implementations\\hostelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\repositories\\interfaces\\ihostelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:repositories\\interfaces\\ihostelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\models\\hostelapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:models\\hostelapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\models\\hostel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:models\\hostel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\models\\eventregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:models\\eventregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\responses\\events\\eventresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\responses\\events\\eventresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\repositories\\interfaces\\ilabrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:repositories\\interfaces\\ilabrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\services\\interfaces\\ilabservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:services\\interfaces\\ilabservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\repositories\\implementations\\labrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:repositories\\implementations\\labrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\models\\systemsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:models\\systemsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\controllers\\labbookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:controllers\\labbookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\repositories\\implementations\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:repositories\\implementations\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\controllers\\baseapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:controllers\\baseapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\controllers\\studentmastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:controllers\\studentmastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\wrappers\\serviceresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:wrappers\\serviceresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\wrappers\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:wrappers\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\responses\\labs\\labbookingresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\responses\\labs\\labbookingresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\models\\labseat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:models\\labseat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\models\\labbooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:models\\labbooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\models\\lab.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:models\\lab.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\repositories\\interfaces\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:repositories\\interfaces\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\requests\\student\\updatestudentprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\requests\\student\\updatestudentprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\requests\\student\\registerstudentrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\requests\\student\\registerstudentrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\repositories\\interfaces\\icomplaintrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:repositories\\interfaces\\icomplaintrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\models\\certificaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:models\\certificaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\services\\interfaces\\imasterdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:services\\interfaces\\imasterdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\services\\interfaces\\icertificateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:services\\interfaces\\icertificateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\services\\interfaces\\icomplaintservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:services\\interfaces\\icomplaintservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\repositories\\interfaces\\iauditlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:repositories\\interfaces\\iauditlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\services\\interfaces\\ibackgroundbookingtask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:services\\interfaces\\ibackgroundbookingtask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\services\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:services\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\services\\interfaces\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:services\\interfaces\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\repositories\\interfaces\\imasterdatarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:repositories\\interfaces\\imasterdatarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\repositories\\interfaces\\icertificaterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:repositories\\interfaces\\icertificaterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\responses\\notifaction\\notificationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\responses\\notifaction\\notificationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\responses\\hostel\\roomoccupancyresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\responses\\hostel\\roomoccupancyresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\responses\\complaints\\complaintresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\responses\\complaints\\complaintresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\responses\\certificates\\certificateresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\responses\\certificates\\certificateresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\requests\\labs\\createlabbookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\requests\\labs\\createlabbookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\requests\\masterdata\\createnotificationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\requests\\masterdata\\createnotificationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\requests\\masterdata\\upsertmasteritemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\requests\\masterdata\\upsertmasteritemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\requests\\certificates\\updatecertificatestatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\requests\\certificates\\updatecertificatestatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\requests\\certificates\\submitcertificaterequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\requests\\certificates\\submitcertificaterequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\requests\\complaints\\resolvecomplaintdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\requests\\complaints\\resolvecomplaintdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\requests\\complaints\\submitcomplaintdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\requests\\complaints\\submitcomplaintdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\requests\\events\\registereventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\requests\\events\\registereventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\requests\\events\\createeventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\requests\\events\\createeventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\requests\\hostel\\updatehostelstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\requests\\hostel\\updatehostelstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\requests\\hostel\\assignroomdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\requests\\hostel\\assignroomdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\requests\\auth\\resetpasswordrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\requests\\auth\\resetpasswordrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\requests\\auth\\forgotpasswordrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\requests\\auth\\forgotpasswordrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\requests\\auth\\verifyemailrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\requests\\auth\\verifyemailrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\dtos\\requests\\auth\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:dtos\\requests\\auth\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\migrations\\20260731100518_initialcleandatabaseschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:migrations\\20260731100518_initialcleandatabaseschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\C# project\\CampusServicesPortal\\Migrations\\20260731095644_ExpandDatabaseSeedData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\migrations\\20260731093933_initialapplicationmigrationschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:migrations\\20260731093933_initialapplicationmigrationschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\migrations\\20260731093933_initialapplicationmigrationschema.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:migrations\\20260731093933_initialapplicationmigrationschema.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\models\\faculty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:models\\faculty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\models\\certificatetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:models\\certificatetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\models\\complaint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:models\\complaint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\models\\complaintcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:models\\complaintcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\models\\venue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:models\\venue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\models\\passwordresettoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:models\\passwordresettoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\models\\studentmasterlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:models\\studentmasterlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|c:\\users\\admin\\desktop\\campous\\c# project 2\\campusservicesportal\\migrations\\20260731095250_synccontextwithunifiedusersschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39C187EC-BB2F-4D9F-823B-B1911B2AB0C5}|CampusServicesPortal.csproj|solutionrelative:migrations\\20260731095250_synccontextwithunifiedusersschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UpdateFineDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Billing\\UpdateFineDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\Billing\\UpdateFineDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Billing\\UpdateFineDto.cs",
+              "RelativeToolTip": "DTOs\\Requests\\Billing\\UpdateFineDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookingExpiryWorker.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Implementations\\BookingExpiryWorker.cs",
+              "RelativeDocumentMoniker": "Services\\Implementations\\BookingExpiryWorker.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Implementations\\BookingExpiryWorker.cs*",
+              "RelativeToolTip": "Services\\Implementations\\BookingExpiryWorker.cs*",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IEventService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\IEventService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IEventService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\IEventService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IEventService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EventService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Implementations\\EventService.cs",
+              "RelativeDocumentMoniker": "Services\\Implementations\\EventService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Implementations\\EventService.cs",
+              "RelativeToolTip": "Services\\Implementations\\EventService.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAUwJ0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EventRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Implementations\\EventRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementations\\EventRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Implementations\\EventRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementations\\EventRepository.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAADwv3EAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IEventRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Interfaces\\IEventRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IEventRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Interfaces\\IEventRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IEventRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Implementations\\AuthService.cs",
+              "RelativeDocumentMoniker": "Services\\Implementations\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Implementations\\AuthService.cs",
+              "RelativeToolTip": "Services\\Implementations\\AuthService.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAowJYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IAuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Interfaces\\IAuthRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IAuthRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Interfaces\\IAuthRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IAuthRepository.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SubmitHostelApplicationDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Hostel\\SubmitHostelApplicationDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\Hostel\\SubmitHostelApplicationDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Hostel\\SubmitHostelApplicationDto.cs",
+              "RelativeToolTip": "DTOs\\Requests\\Hostel\\SubmitHostelApplicationDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BillingService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Implementations\\BillingService.cs",
+              "RelativeDocumentMoniker": "Services\\Implementations\\BillingService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Implementations\\BillingService.cs",
+              "RelativeToolTip": "Services\\Implementations\\BillingService.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAcwFAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Implementations\\StudentService.cs",
+              "RelativeDocumentMoniker": "Services\\Implementations\\StudentService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Implementations\\StudentService.cs",
+              "RelativeToolTip": "Services\\Implementations\\StudentService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\IStudentService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IStudentService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\IStudentService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IStudentService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACEAAABOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-03T05:32:27.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Implementations\\AuthRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementations\\AuthRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Implementations\\AuthRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementations\\AuthRepository.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAA6wKkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "StudentProfileResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Responses\\Student\\StudentProfileResponseDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Responses\\Student\\StudentProfileResponseDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Responses\\Student\\StudentProfileResponseDto.cs",
+              "RelativeToolTip": "DTOs\\Responses\\Student\\StudentProfileResponseDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Responses\\Auth\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Responses\\Auth\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Responses\\Auth\\AuthResponseDto.cs",
+              "RelativeToolTip": "DTOs\\Responses\\Auth\\AuthResponseDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BillingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Implementations\\BillingRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementations\\BillingRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Implementations\\BillingRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementations\\BillingRepository.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAIwEIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IBillingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Interfaces\\IBillingRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IBillingRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Interfaces\\IBillingRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IBillingRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DeactivationCheckResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Responses\\Auth\\DeactivationCheckResponseDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Responses\\Auth\\DeactivationCheckResponseDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Responses\\Auth\\DeactivationCheckResponseDto.cs",
+              "RelativeToolTip": "DTOs\\Responses\\Auth\\DeactivationCheckResponseDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "BillingController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Controllers\\BillingController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BillingController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Controllers\\BillingController.cs",
+              "RelativeToolTip": "Controllers\\BillingController.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAxwDMAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\Room.cs",
+              "RelativeDocumentMoniker": "Models\\Room.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\Room.cs",
+              "RelativeToolTip": "Models\\Room.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LabService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Implementations\\LabService.cs",
+              "RelativeDocumentMoniker": "Services\\Implementations\\LabService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Implementations\\LabService.cs",
+              "RelativeToolTip": "Services\\Implementations\\LabService.cs",
+              "ViewState": "AQIAAJ8AAAAAAAAAAAAuwGQAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "GenerateLabFineDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Billing\\GenerateLabFineDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\Billing\\GenerateLabFineDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Billing\\GenerateLabFineDto.cs",
+              "RelativeToolTip": "DTOs\\Requests\\Billing\\GenerateLabFineDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AssignFeeDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Billing\\AssignFeeDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\Billing\\AssignFeeDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Billing\\AssignFeeDto.cs",
+              "RelativeToolTip": "DTOs\\Requests\\Billing\\AssignFeeDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IBillingService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\IBillingService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IBillingService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\IBillingService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IBillingService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "FeePaymentResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Responses\\Billing\\FeePaymentResponseDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Responses\\Billing\\FeePaymentResponseDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Responses\\Billing\\FeePaymentResponseDto.cs",
+              "RelativeToolTip": "DTOs\\Responses\\Billing\\FeePaymentResponseDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "FeePayment.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\FeePayment.cs",
+              "RelativeDocumentMoniker": "Models\\FeePayment.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\FeePayment.cs",
+              "RelativeToolTip": "Models\\FeePayment.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FeeType.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\FeeType.cs",
+              "RelativeDocumentMoniker": "Models\\FeeType.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\FeeType.cs",
+              "RelativeToolTip": "Models\\FeeType.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "HostelApplication.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\HostelApplication.cs",
+              "RelativeDocumentMoniker": "Models\\HostelApplication.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\HostelApplication.cs",
+              "RelativeToolTip": "Models\\HostelApplication.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Hostel.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\Hostel.cs",
+              "RelativeDocumentMoniker": "Models\\Hostel.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\Hostel.cs",
+              "RelativeToolTip": "Models\\Hostel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "EventRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\EventRegistration.cs",
+              "RelativeDocumentMoniker": "Models\\EventRegistration.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\EventRegistration.cs",
+              "RelativeToolTip": "Models\\EventRegistration.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "EventResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Responses\\Events\\EventResponseDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Responses\\Events\\EventResponseDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Responses\\Events\\EventResponseDto.cs",
+              "RelativeToolTip": "DTOs\\Responses\\Events\\EventResponseDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "HostelRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Implementations\\HostelRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementations\\HostelRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Implementations\\HostelRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementations\\HostelRepository.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAowEgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "HostelService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Implementations\\HostelService.cs",
+              "RelativeDocumentMoniker": "Services\\Implementations\\HostelService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Implementations\\HostelService.cs",
+              "RelativeToolTip": "Services\\Implementations\\HostelService.cs",
+              "ViewState": "AQIAAHkAAAAAAAAAAAAcwJUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "HostelApplicationsController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Controllers\\HostelApplicationsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HostelApplicationsController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Controllers\\HostelApplicationsController.cs",
+              "RelativeToolTip": "Controllers\\HostelApplicationsController.cs",
+              "ViewState": "AQIAAC8AAAAAAAAAAAAIwDwAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Models\\Student.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\Student.cs",
+              "RelativeToolTip": "Models\\Student.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "HostelApplicationResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Responses\\Hostel\\HostelApplicationResponseDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Responses\\Hostel\\HostelApplicationResponseDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Responses\\Hostel\\HostelApplicationResponseDto.cs",
+              "RelativeToolTip": "DTOs\\Responses\\Hostel\\HostelApplicationResponseDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ILabRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Interfaces\\ILabRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\ILabRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Interfaces\\ILabRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\ILabRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ILabService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\ILabService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ILabService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\ILabService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ILabService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "SystemSetting.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\SystemSetting.cs",
+              "RelativeDocumentMoniker": "Models\\SystemSetting.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\SystemSetting.cs",
+              "RelativeToolTip": "Models\\SystemSetting.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IHostelService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\IHostelService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IHostelService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\IHostelService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IHostelService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAB0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "EventsController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Controllers\\EventsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EventsController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Controllers\\EventsController.cs",
+              "RelativeToolTip": "Controllers\\EventsController.cs",
+              "ViewState": "AQIAAC8AAAAAAAAAAAAIwD0AAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IHostelRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Interfaces\\IHostelRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IHostelRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Interfaces\\IHostelRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IHostelRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "LabRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Implementations\\LabRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementations\\LabRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Implementations\\LabRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementations\\LabRepository.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAgwCwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "LabBookingsController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Controllers\\LabBookingsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LabBookingsController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Controllers\\LabBookingsController.cs",
+              "RelativeToolTip": "Controllers\\LabBookingsController.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAAAwwDcAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ServiceResult.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Wrappers\\ServiceResult.cs",
+              "RelativeDocumentMoniker": "Wrappers\\ServiceResult.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Wrappers\\ServiceResult.cs",
+              "RelativeToolTip": "Wrappers\\ServiceResult.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Wrappers\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "Wrappers\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Wrappers\\ApiResponse.cs",
+              "RelativeToolTip": "Wrappers\\ApiResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\Event.cs",
+              "RelativeDocumentMoniker": "Models\\Event.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\Event.cs",
+              "RelativeToolTip": "Models\\Event.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "Controllers\\StudentsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Implementations\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementations\\StudentRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Implementations\\StudentRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementations\\StudentRepository.cs",
+              "ViewState": "AQIAAFoAAAAAAAAAAAAYwF4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "StudentMasterController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Controllers\\StudentMasterController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StudentMasterController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Controllers\\StudentMasterController.cs",
+              "RelativeToolTip": "Controllers\\StudentMasterController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACYAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "BaseApiController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Controllers\\BaseApiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BaseApiController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Controllers\\BaseApiController.cs",
+              "RelativeToolTip": "Controllers\\BaseApiController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "LabBookingResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Responses\\Labs\\LabBookingResponseDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Responses\\Labs\\LabBookingResponseDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Responses\\Labs\\LabBookingResponseDto.cs",
+              "RelativeToolTip": "DTOs\\Responses\\Labs\\LabBookingResponseDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "LabBooking.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\LabBooking.cs",
+              "RelativeDocumentMoniker": "Models\\LabBooking.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\LabBooking.cs",
+              "RelativeToolTip": "Models\\LabBooking.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "LabSeat.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\LabSeat.cs",
+              "RelativeDocumentMoniker": "Models\\LabSeat.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\LabSeat.cs",
+              "RelativeToolTip": "Models\\LabSeat.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Lab.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\Lab.cs",
+              "RelativeDocumentMoniker": "Models\\Lab.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\Lab.cs",
+              "RelativeToolTip": "Models\\Lab.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "UpdateStudentProfileDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Student\\UpdateStudentProfileDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\Student\\UpdateStudentProfileDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Student\\UpdateStudentProfileDto.cs",
+              "RelativeToolTip": "DTOs\\Requests\\Student\\UpdateStudentProfileDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "IStudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Interfaces\\IStudentRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IStudentRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Interfaces\\IStudentRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IStudentRepository.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAQwBUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "RegisterStudentRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Student\\RegisterStudentRequestDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\Student\\RegisterStudentRequestDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Student\\RegisterStudentRequestDto.cs",
+              "RelativeToolTip": "DTOs\\Requests\\Student\\RegisterStudentRequestDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAAA5wAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "IComplaintRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Interfaces\\IComplaintRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IComplaintRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Interfaces\\IComplaintRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IComplaintRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "CertificateRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\CertificateRequest.cs",
+              "RelativeDocumentMoniker": "Models\\CertificateRequest.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\CertificateRequest.cs",
+              "RelativeToolTip": "Models\\CertificateRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "IMasterDataService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\IMasterDataService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IMasterDataService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\IMasterDataService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IMasterDataService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "ICertificateService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\ICertificateService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ICertificateService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\ICertificateService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ICertificateService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "IComplaintService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\IComplaintService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IComplaintService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\IComplaintService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IComplaintService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\ITokenService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ITokenService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\ITokenService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:27.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\IEmailService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IEmailService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\IEmailService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "IBackgroundBookingTask.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\IBackgroundBookingTask.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IBackgroundBookingTask.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Services\\Interfaces\\IBackgroundBookingTask.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IBackgroundBookingTask.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "IAuditLogRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Interfaces\\IAuditLogRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IAuditLogRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Interfaces\\IAuditLogRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IAuditLogRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "IMasterDataRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Interfaces\\IMasterDataRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IMasterDataRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Interfaces\\IMasterDataRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IMasterDataRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "ICertificateRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Interfaces\\ICertificateRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\ICertificateRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Repositories\\Interfaces\\ICertificateRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\ICertificateRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "NotificationResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Responses\\Notifaction\\NotificationResponseDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Responses\\Notifaction\\NotificationResponseDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Responses\\Notifaction\\NotificationResponseDto.cs",
+              "RelativeToolTip": "DTOs\\Responses\\Notifaction\\NotificationResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "RoomOccupancyResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Responses\\Hostel\\RoomOccupancyResponseDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Responses\\Hostel\\RoomOccupancyResponseDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Responses\\Hostel\\RoomOccupancyResponseDto.cs",
+              "RelativeToolTip": "DTOs\\Responses\\Hostel\\RoomOccupancyResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "ComplaintResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Responses\\Complaints\\ComplaintResponseDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Responses\\Complaints\\ComplaintResponseDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Responses\\Complaints\\ComplaintResponseDto.cs",
+              "RelativeToolTip": "DTOs\\Responses\\Complaints\\ComplaintResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "CertificateResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Responses\\Certificates\\CertificateResponseDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Responses\\Certificates\\CertificateResponseDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Responses\\Certificates\\CertificateResponseDto.cs",
+              "RelativeToolTip": "DTOs\\Responses\\Certificates\\CertificateResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "CreateNotificationDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\MasterData\\CreateNotificationDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\MasterData\\CreateNotificationDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\MasterData\\CreateNotificationDto.cs",
+              "RelativeToolTip": "DTOs\\Requests\\MasterData\\CreateNotificationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "UpsertMasterItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\MasterData\\UpsertMasterItemDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\MasterData\\UpsertMasterItemDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\MasterData\\UpsertMasterItemDto.cs",
+              "RelativeToolTip": "DTOs\\Requests\\MasterData\\UpsertMasterItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "UpdateCertificateStatusDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Certificates\\UpdateCertificateStatusDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\Certificates\\UpdateCertificateStatusDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Certificates\\UpdateCertificateStatusDto.cs",
+              "RelativeToolTip": "DTOs\\Requests\\Certificates\\UpdateCertificateStatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "CreateLabBookingDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Labs\\CreateLabBookingDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\Labs\\CreateLabBookingDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Labs\\CreateLabBookingDto.cs",
+              "RelativeToolTip": "DTOs\\Requests\\Labs\\CreateLabBookingDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "SubmitCertificateRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Certificates\\SubmitCertificateRequestDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\Certificates\\SubmitCertificateRequestDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Certificates\\SubmitCertificateRequestDto.cs",
+              "RelativeToolTip": "DTOs\\Requests\\Certificates\\SubmitCertificateRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "ResolveComplaintDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Complaints\\ResolveComplaintDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\Complaints\\ResolveComplaintDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Complaints\\ResolveComplaintDto.cs",
+              "RelativeToolTip": "DTOs\\Requests\\Complaints\\ResolveComplaintDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "SubmitComplaintDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Complaints\\SubmitComplaintDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\Complaints\\SubmitComplaintDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Complaints\\SubmitComplaintDto.cs",
+              "RelativeToolTip": "DTOs\\Requests\\Complaints\\SubmitComplaintDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "RegisterEventDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Events\\RegisterEventDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\Events\\RegisterEventDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Events\\RegisterEventDto.cs",
+              "RelativeToolTip": "DTOs\\Requests\\Events\\RegisterEventDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "CreateEventDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Events\\CreateEventDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\Events\\CreateEventDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Events\\CreateEventDto.cs",
+              "RelativeToolTip": "DTOs\\Requests\\Events\\CreateEventDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "UpdateHostelStatusDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Hostel\\UpdateHostelStatusDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\Hostel\\UpdateHostelStatusDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Hostel\\UpdateHostelStatusDto.cs",
+              "RelativeToolTip": "DTOs\\Requests\\Hostel\\UpdateHostelStatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "AssignRoomDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Hostel\\AssignRoomDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\Hostel\\AssignRoomDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Hostel\\AssignRoomDto.cs",
+              "RelativeToolTip": "DTOs\\Requests\\Hostel\\AssignRoomDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "ResetPasswordRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Auth\\ResetPasswordRequestDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\Auth\\ResetPasswordRequestDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Auth\\ResetPasswordRequestDto.cs",
+              "RelativeToolTip": "DTOs\\Requests\\Auth\\ResetPasswordRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "ForgotPasswordRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Auth\\ForgotPasswordRequestDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\Auth\\ForgotPasswordRequestDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Auth\\ForgotPasswordRequestDto.cs",
+              "RelativeToolTip": "DTOs\\Requests\\Auth\\ForgotPasswordRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "VerifyEmailRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Auth\\VerifyEmailRequestDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\Auth\\VerifyEmailRequestDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Auth\\VerifyEmailRequestDto.cs",
+              "RelativeToolTip": "DTOs\\Requests\\Auth\\VerifyEmailRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Auth\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Requests\\Auth\\LoginRequestDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\DTOs\\Requests\\Auth\\LoginRequestDto.cs",
+              "RelativeToolTip": "DTOs\\Requests\\Auth\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "20260731100518_InitialCleanDatabaseSchema.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Migrations\\20260731100518_InitialCleanDatabaseSchema.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260731100518_InitialCleanDatabaseSchema.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Migrations\\20260731100518_InitialCleanDatabaseSchema.cs",
+              "RelativeToolTip": "Migrations\\20260731100518_InitialCleanDatabaseSchema.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "20260731095644_ExpandDatabaseSeedData.cs",
+              "DocumentMoniker": "Z:\\C# project\\CampusServicesPortal\\Migrations\\20260731095644_ExpandDatabaseSeedData.cs",
+              "ToolTip": "Z:\\C# project\\CampusServicesPortal\\Migrations\\20260731095644_ExpandDatabaseSeedData.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "20260731093933_InitialApplicationMigrationSchema.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Migrations\\20260731093933_InitialApplicationMigrationSchema.Designer.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260731093933_InitialApplicationMigrationSchema.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Migrations\\20260731093933_InitialApplicationMigrationSchema.Designer.cs",
+              "RelativeToolTip": "Migrations\\20260731093933_InitialApplicationMigrationSchema.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "20260731093933_InitialApplicationMigrationSchema.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Migrations\\20260731093933_InitialApplicationMigrationSchema.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260731093933_InitialApplicationMigrationSchema.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Migrations\\20260731093933_InitialApplicationMigrationSchema.cs",
+              "RelativeToolTip": "Migrations\\20260731093933_InitialApplicationMigrationSchema.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "20260731095250_SyncContextWithUnifiedUsersSchema.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Migrations\\20260731095250_SyncContextWithUnifiedUsersSchema.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260731095250_SyncContextWithUnifiedUsersSchema.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Migrations\\20260731095250_SyncContextWithUnifiedUsersSchema.cs",
+              "RelativeToolTip": "Migrations\\20260731095250_SyncContextWithUnifiedUsersSchema.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\Notification.cs",
+              "RelativeDocumentMoniker": "Models\\Notification.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\Notification.cs",
+              "RelativeToolTip": "Models\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "CertificateType.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\CertificateType.cs",
+              "RelativeDocumentMoniker": "Models\\CertificateType.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\CertificateType.cs",
+              "RelativeToolTip": "Models\\CertificateType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "Complaint.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\Complaint.cs",
+              "RelativeDocumentMoniker": "Models\\Complaint.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\Complaint.cs",
+              "RelativeToolTip": "Models\\Complaint.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "ComplaintCategory.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\ComplaintCategory.cs",
+              "RelativeDocumentMoniker": "Models\\ComplaintCategory.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\ComplaintCategory.cs",
+              "RelativeToolTip": "Models\\ComplaintCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "Faculty.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\Faculty.cs",
+              "RelativeDocumentMoniker": "Models\\Faculty.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\Faculty.cs",
+              "RelativeToolTip": "Models\\Faculty.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "Venue.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\Venue.cs",
+              "RelativeDocumentMoniker": "Models\\Venue.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\Venue.cs",
+              "RelativeToolTip": "Models\\Venue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "PasswordResetToken.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\PasswordResetToken.cs",
+              "RelativeDocumentMoniker": "Models\\PasswordResetToken.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\PasswordResetToken.cs",
+              "RelativeToolTip": "Models\\PasswordResetToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "StudentMasterList.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\StudentMasterList.cs",
+              "RelativeDocumentMoniker": "Models\\StudentMasterList.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\campous\\C# project 2\\CampusServicesPortal\\Models\\StudentMasterList.cs",
+              "RelativeToolTip": "Models\\StudentMasterList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T05:32:28.107Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

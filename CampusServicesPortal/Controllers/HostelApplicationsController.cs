@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Security.Claims;
 using System.Threading.Tasks;
@@ -10,7 +10,7 @@ using CampusServicesPortal.DTOs.Requests.Hostel.Application;
 
 namespace CampusServicesPortal.Controllers
 {
-   // [Authorize]
+    [Authorize]
     [Route("api/hostel-applications")]
     public class HostelApplicationsController : BaseApiController
     {
@@ -19,6 +19,14 @@ namespace CampusServicesPortal.Controllers
         public HostelApplicationsController(IHostelService hostelService)
         {
             _hostelService = hostelService;
+        }
+
+        // 🛠️ NEW ENDPOINT: GET /api/hostel-applications/hostels — Student/Admin: Fetch active master buildings lookup
+        [HttpGet("hostels")]
+        public async Task<IActionResult> GetHostelsMasterList()
+        {
+            var result = await _hostelService.GetAllActiveHostelsAsync();
+            return ProcessServiceResult(result, "Master hostel buildings list loaded successfully.");
         }
 
         // POST /api/hostel-applications — Student: Submit a new housing application request [PDF: 0.1.6]

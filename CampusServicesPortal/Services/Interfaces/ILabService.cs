@@ -1,22 +1,11 @@
-﻿using System.Threading.Tasks;
-using CampusServicesPortal.DTOs.Requests.Labs;
-using CampusServicesPortal.DTOs.Responses.Labs;
-using CampusServicesPortal.Wrappers;
+﻿using CampusServicesPortal.DTOs.Responses.Labs;
 
-namespace CampusServicesPortal.Services.Interfaces
+namespace CampusServicesPortal.Services.Interfaces;
+
+public interface ILabService
 {
-    public interface ILabService
-    {
-        // Generates the time-sensitive temporary 15-minute verification layout hold
-        Task<ServiceResult<LabBookingResponseDto>> CreateBookingHoldAsync(int studentId, CreateLabBookingDto request);
-
-        // Finalizes booking parameters
-        Task<ServiceResult<LabBookingResponseDto>> ConfirmBookingAsync(int bookingId, int studentId);
-
-        // Drops the record slot cleanly
-        Task<ServiceResult<object>> CancelBookingAsync(int bookingId, int studentId);
-
-        // Swept automatically on a thread schedule wrapper (No consumer response payload needed)
-        Task ProcessExpiredHoldsAsync();
-    }
+    Task<IEnumerable<LabMinimalResponseDto>> GetAllLabsAsync();
+    Task<bool> CreateLabAsync(string name, string labType, int capacity);
+    Task<bool> AddSeatToLabAsync(int labId, string seatNumber);
+    Task<bool> RemoveSeatFromLabAsync(int labId, int seatId);
 }

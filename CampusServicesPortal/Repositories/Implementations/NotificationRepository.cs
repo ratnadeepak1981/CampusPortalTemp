@@ -26,6 +26,14 @@ namespace CampusServicesPortal.Repositories
                 .ToListAsync();
         }
 
+        public async Task<IEnumerable<Notification>> GetAllAsync()
+        {
+            return await _context.Notifications
+                .AsNoTracking()
+                .OrderByDescending(n => n.Id) // Sorts system audit ledger latest logs first
+                .ToListAsync();
+        }
+
         public async Task<Notification?> GetByIdAndStudentIdAsync(int id, int studentId)
         {
             // Security Constraint: Ensures a student can only retrieve owned notifications [PDF: 0.1.16]

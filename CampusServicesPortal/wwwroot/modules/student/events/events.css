@@ -1,0 +1,135 @@
+/* ==========================================================================
+   Campus Services Portal - Student Events Layout System Stylesheet
+   ========================================================================== */
+
+/* 🎚️ Multi-Column Auto-Responsive Grid Track Layout */
+/* ==========================================================================
+   Campus Services Portal - Student Events Dynamic Grid Layout Stylesheet
+   ========================================================================== */
+
+/* Responsive Multi-Column Layout Tracking */
+#events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 20px;
+    padding: 8px 0;
+}
+
+/* Base Card Shell Structural Containers */
+#events-grid .card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-top: 4px solid var(--primary-blue);
+    border-radius: var(--radius-md);
+    padding: 24px;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 290px;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+}
+
+#events-grid .card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+/* Top Meta Row Flexbox Alignment Alignment */
+#events-grid .card-meta-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+    gap: 10px;
+}
+
+#events-grid .badge-approved {
+    background-color: var(--status-available-bg);
+    color: var(--status-available-text);
+    border: 1px solid var(--status-available-border);
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 600;
+    border-radius: var(--radius-sm);
+    text-transform: uppercase;
+}
+
+#events-grid .text-secondary {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+/* Core Typography Hierarchy Blocks */
+#events-grid h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--primary-navy);
+    margin: 4px 0 8px 0;
+    line-height: 1.3;
+}
+
+#events-grid p.text-secondary {
+    font-size: 13px;
+    color: var(--text-secondary);
+    line-height: 1.4;
+    margin-bottom: 16px;
+}
+
+/* Schedule Time Slot Metadata Configurations */
+#events-grid .time-row {
+    font-size: 12px;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 6px;
+}
+
+#events-grid .time-row:last-of-type {
+    margin-bottom: 20px;
+}
+
+/* Interactive Event Action Form Triggers */
+#events-grid .btn {
+    width: 100%;
+    padding: 10px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: var(--radius-sm);
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: var(--transition);
+    text-align: center;
+}
+
+/* State: Open for registration entries */
+#events-grid .btn-primary {
+    background-color: var(--primary-blue);
+    border-color: var(--primary-blue);
+    color: var(--text-white);
+}
+
+#events-grid .btn-primary:hover {
+    background-color: var(--primary-blue-hover);
+    border-color: var(--primary-blue-hover);
+}
+
+/* State: Checked and persistently registered [BRD Rule 9] */
+#events-grid .btn-secondary {
+    background-color: var(--status-broken-bg) !important;
+    border-color: var(--status-broken-border) !important;
+    color: var(--status-broken-text) !important;
+    cursor: default !important;
+    opacity: 0.8;
+}
+
+/* State: Target capacity limits reached */
+#events-grid .btn-danger {
+    background-color: var(--status-occupied-bg) !important;
+    border-color: var(--status-occupied-border) !important;
+    color: var(--status-occupied-text) !important;
+    cursor: not-allowed !important;
+}

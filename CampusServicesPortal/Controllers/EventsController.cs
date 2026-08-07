@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Security.Claims;
 using System.Threading.Tasks;
@@ -31,7 +31,7 @@ namespace CampusServicesPortal.Controllers
         }
 
         // POST /api/events — Admin: Schedule an event with layout overlap protections (Rule #6 & #13)
-       // [Authorize(Roles = "Admin")]
+        [Authorize(Roles = "Admin")]
         [HttpPost]
         public async Task<IActionResult> CreateEvent([FromBody] CreateEventDto request)
         {
@@ -55,6 +55,15 @@ namespace CampusServicesPortal.Controllers
             int studentId = GetCurrentStudentId();
             var result = await _eventService.CancelRegistrationAsync(id, studentId);
             return ProcessServiceResult(result, "Event tracking registration allocation slot cancelled successfully.");
+        }
+
+        // GET /api/events/{id}/registrations — Admin: View student registrations for an event
+        [Authorize(Roles = "Admin")]
+        [HttpGet("{id}/registrations")]
+        public async Task<IActionResult> GetEventRegistrations(int id)
+        {
+            var result = await _eventService.GetEventRegistrationsAsync(id);
+            return ProcessServiceResult(result, "Event attendee registrations retrieved successfully.");
         }
 
         private int GetCurrentStudentId()

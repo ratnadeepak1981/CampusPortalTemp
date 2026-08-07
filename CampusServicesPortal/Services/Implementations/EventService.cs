@@ -1,8 +1,9 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using CampusServicesPortal.DTOs.Requests.Events;
+using CampusServicesPortal.DTOs.Requests.Nortifcation;
 using CampusServicesPortal.DTOs.Responses.Events;
 using CampusServicesPortal.Models;
 using CampusServicesPortal.Repositories.Interfaces;
@@ -14,10 +15,12 @@ namespace CampusServicesPortal.Services.Implementations
     public class EventService : IEventService
     {
         private readonly IEventRepository _eventRepository;
+        private readonly INotificationService _notificationService;
 
-        public EventService(IEventRepository eventRepository)
+        public EventService(IEventRepository eventRepository, INotificationService notificationService)
         {
             _eventRepository = eventRepository;
+            _notificationService = notificationService;
         }
 
         public async Task<ServiceResult<EventResponseDto>> CreateEventAsync(CreateEventDto request)
@@ -92,11 +95,30 @@ namespace CampusServicesPortal.Services.Implementations
             };
 
             await _eventRepository.AddRegistrationAsync(registration);
+
+            // =========================================================================
+            // 🚀 AUTOMATED TRIGGER: Stage your unread notification alert card [INDEX]
+            // =========================================================================
+            string eventTitle = targetEvent.Title ?? "University Event";
+            string locationVenue = targetEvent.Venue?.Name ?? "Main Campus Grounds";
+
+            // Call your decoupled notification service pipeline to queue the model entry
+            await _notificationService.SendInternalNotificationAsync(new CreateNotificationDto
+            {
+                StudentId = studentId, // Targets exclusively the single registering student [INDEX]
+                Type = "EventRegistrationHeld",
+                Message = $"Reservation hold initiated! A seat for '{eventTitle}' at venue '{locationVenue}' has been temporarily locked for you. Complete confirmation within 15 minutes."
+            });
+            // =========================================================================
+
+            // 6. ACID ATOMIC RECONCILIATION FLUSH [INDEX]
+            // Commits BOTH rows concurrently inside a single implicit native SQL transaction! [INDEX]
             await _eventRepository.SaveChangesAsync();
 
             var response = MapToResponseDto(targetEvent, targetEvent.Venue?.Name ?? "Unknown Venue", currentRegisteredCount + 1);
             return ServiceResult<EventResponseDto>.Success(response, 201);
         }
+
 
         public async Task<ServiceResult<object>> CancelRegistrationAsync(int eventId, int studentId)
         {
@@ -140,6 +162,26 @@ namespace CampusServicesPortal.Services.Implementations
                 Description = ev.Description,
                 UsesReservedSeating = false // Default fallback until schema extends [PDF: 0.1.12]
             };
+        }
+
+        public async Task<ServiceResult<IEnumerable<object>>> GetEventRegistrationsAsync(int eventId)
+        {
+            var regs = await _eventRepository.GetEventRegistrationsAsync(eventId);
+            var dtos = regs.Select(r => new
+            {
+                r.Id,
+                r.EventId,
+                r.StudentId,
+                Student = r.Student != null ? new
+                {
+                    r.Student.Id,
+                    r.Student.IndexNumber,
+                    r.Student.FullName
+                } : null,
+                r.Status,
+                r.ExpiresAt
+            });
+            return ServiceResult<IEnumerable<object>>.Success(dtos, 200);
         }
 
         // Inside EventService.cs - Ensure 'public' modifier is explicitly written

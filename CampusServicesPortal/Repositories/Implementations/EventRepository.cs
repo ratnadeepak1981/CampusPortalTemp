@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
@@ -112,5 +112,38 @@ namespace CampusServicesPortal.Repositories.Implementations
             return await GetActiveAndHeldRegistrationCountAsync(eventId);
         }
 
+        public async Task<IEnumerable<Venue>> GetAllVenuesAsync()
+        {
+            return await _context.Venues.Where(v => v.IsActive).OrderBy(v => v.Name).ToListAsync();
+        }
+
+        public async Task AddVenueAsync(Venue venue)
+        {
+            await _context.Venues.AddAsync(venue);
+        }
+
+        public void UpdateVenue(Venue venue)
+        {
+            _context.Venues.Update(venue);
+        }
+
+        public async Task<bool> VenueHasUpcomingEventsAsync(int venueId)
+        {
+            return await _context.Events.AnyAsync(e => e.VenueId == venueId && e.StartDateTime >= DateTime.UtcNow);
+        }
+
+        public async Task<IEnumerable<EventRegistration>> GetEventRegistrationsAsync(int eventId)
+        {
+            return await _context.EventRegistrations
+                .Include(r => r.Student)
+                .Where(r => r.EventId == eventId)
+                .OrderByDescending(r => r.Id)
+                .ToListAsync();
+        }
+
+        public void UpdateEvent(Event ev)
+        {
+            _context.Events.Update(ev);
+        }
     }
 }

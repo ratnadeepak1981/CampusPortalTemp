@@ -1,4 +1,4 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using Microsoft.EntityFrameworkCore;
@@ -16,6 +16,17 @@ namespace CampusServicesPortal.Repositories.Implementations
         {
             _context = context;
         }
+
+        // 🛠️ NEW METHOD IMPLEMENTATION: Fetch all master records from the database
+        public async Task<IEnumerable<Hostel>> GetAllHostelsAsync()
+        {
+            return await _context.Hostels
+                .Include(h => h.Rooms)
+                .Where(h => h.IsActive) // Only select active buildings as verified in SSMS
+                .OrderBy(h => h.Name)
+                .ToListAsync();
+        }
+
 
         public async Task<HostelApplication?> GetApplicationByIdAsync(int id)
         {

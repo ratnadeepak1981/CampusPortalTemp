@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
 using CampusServicesPortal.Models;
@@ -23,6 +23,12 @@ namespace CampusServicesPortal.Repositories.Interfaces
         Task<IEnumerable<EventRegistration>> GetExpiredRegistrationHoldsAsync(DateTime thresholdTime);
         void UpdateRegistrationStatus(EventRegistration registration);
 
+        Task<IEnumerable<Venue>> GetAllVenuesAsync();
+        Task AddVenueAsync(Venue venue);
+        void UpdateVenue(Venue venue);
+        Task<bool> VenueHasUpcomingEventsAsync(int venueId);
+        Task<IEnumerable<EventRegistration>> GetEventRegistrationsAsync(int eventId);
+        void UpdateEvent(Event ev);
         Task<int> GetRegistrationCountAsync(int eventId);
     }
 }

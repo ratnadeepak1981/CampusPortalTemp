@@ -4,6 +4,9 @@
     {
         public int LabId { get; set; }
 
+        // ADD THIS PROPERTY:
+        public int StudentId { get; set; }
+
         // This is null for Science Labs, but strictly required for Computer Labs (Rules 8 & 14)
         public int? SeatId { get; set; }
 

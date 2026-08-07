@@ -1,30 +1,15 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Threading.Tasks;
-using CampusServicesPortal.Models;
+﻿using CampusServicesPortal.Models; // Replace with your actual entity namespace
 
-namespace CampusServicesPortal.Repositories.Interfaces
+namespace CampusServicesPortal.Repositories.Interfaces;
+
+public interface ILabRepository
 {
-    public interface ILabRepository
-    {
-        // === Core Retrieval Queries ===
-        Task<Lab?> GetLabByIdAsync(int labId);
-        Task<LabBooking?> GetBookingByIdAsync(int bookingId);
-        Task<IEnumerable<LabBooking>> GetActiveStudentBookingsAsync(int studentId);
-
-        // === Validation Rule Checks ===
-        Task<bool> IsSeatBookedAsync(int labId, int seatId, DateTime date, string timeSlot);
-        Task<int> GetActiveBookingCountForSlotAsync(int labId, DateTime date, string timeSlot);
-        Task<bool> HasStudentExceededDailyLimitAsync(int studentId, DateTime date);
-
-        // === Mutation Operations ===
-        Task AddBookingAsync(LabBooking booking);
-
-
-        Task<IEnumerable<LabBooking>> GetExpiredHoldsAsync(DateTime thresholdTime);
-
-        Task<int> GetReservationHoldMinutesAsync();
-        // === Commit Changes ===
-        Task SaveChangesAsync();
-    }
+    Task<Lab?> GetByIdAsync(int id);
+    Task<IEnumerable<Lab>> GetAllAsync();
+    Task<IEnumerable<LabSeat>> GetSeatsByLabIdAsync(int labId);
+    Task<bool> HasFutureBookingsForSeatAsync(int seatId);
+    Task AddLabAsync(Lab lab);
+    Task AddSeatAsync(LabSeat seat);
+    Task DeleteSeatAsync(LabSeat seat);
+    Task<bool> SaveChangesAsync();
 }

@@ -1,5 +1,57 @@
 [
   {
+    "ContainingType": "CampusServicesPortal.Controllers.SystemSettingsController",
+    "Method": "GetDefaultPageSize",
+    "RelativePath": "api/admin/system-settings/default-page-size",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CampusServicesPortal.Controllers.SystemSettingsController",
+    "Method": "UpdateDefaultPageSize",
+    "RelativePath": "api/admin/system-settings/default-page-size",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CampusServicesPortal.Controllers.UpdatePageSizeDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CampusServicesPortal.Controllers.SystemSettingsController",
+    "Method": "GetHoldMinutes",
+    "RelativePath": "api/admin/system-settings/reservation-hold-minutes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CampusServicesPortal.Controllers.SystemSettingsController",
+    "Method": "UpdateHoldMinutes",
+    "RelativePath": "api/admin/system-settings/reservation-hold-minutes",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CampusServicesPortal.Controllers.UpdateHoldMinutesDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "CampusServicesPortal.Controllers.AuthController",
     "Method": "CheckDeactivation",
     "RelativePath": "api/auth/deactivate-check/{studentId}",
@@ -166,7 +218,13 @@
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
-    "Parameters": [],
+    "Parameters": [
+      {
+        "Name": "studentId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
     "ReturnTypes": []
   },
   {
@@ -193,11 +251,6 @@
     "IsController": true,
     "Order": 0,
     "Parameters": [
-      {
-        "Name": "studentId",
-        "Type": "System.Int32",
-        "IsRequired": false
-      },
       {
         "Name": "request",
         "Type": "CampusServicesPortal.DTOs.Requests.Certificates.SubmitCertificateRequestDto",
@@ -245,18 +298,12 @@
   },
   {
     "ContainingType": "CampusServicesPortal.Controllers.CertificateRequestsController",
-    "Method": "GetStudentRequests",
-    "RelativePath": "api/certificate-requests/student/{studentId}",
+    "Method": "GetMyCertificateRequests",
+    "RelativePath": "api/certificate-requests/student",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
-    "Parameters": [
-      {
-        "Name": "studentId",
-        "Type": "System.Int32",
-        "IsRequired": true
-      }
-    ],
+    "Parameters": [],
     "ReturnTypes": []
   },
   {
@@ -394,11 +441,6 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "studentId",
-        "Type": "System.Int32",
-        "IsRequired": false
-      },
-      {
         "Name": "request",
         "Type": "CampusServicesPortal.DTOs.Requests.Complaints.SubmitComplaintDto",
         "IsRequired": true
@@ -445,18 +487,12 @@
   },
   {
     "ContainingType": "CampusServicesPortal.Controllers.ComplaintsController",
-    "Method": "GetStudentComplaints",
-    "RelativePath": "api/complaints/student/{studentId}",
+    "Method": "GetMyComplaints",
+    "RelativePath": "api/complaints/student",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
-    "Parameters": [
-      {
-        "Name": "studentId",
-        "Type": "System.Int32",
-        "IsRequired": true
-      }
-    ],
+    "Parameters": [],
     "ReturnTypes": []
   },
   {
@@ -490,6 +526,22 @@
     "Method": "CancelRegistration",
     "RelativePath": "api/events/{id}/register",
     "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CampusServicesPortal.Controllers.EventsController",
+    "Method": "GetEventRegistrations",
+    "RelativePath": "api/events/{id}/registrations",
+    "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
     "Parameters": [
@@ -581,6 +633,69 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "CampusServicesPortal.Controllers.FeeTypesController",
+    "Method": "GetFeeTypes",
+    "RelativePath": "api/fee-types",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CampusServicesPortal.Controllers.FeeTypesController",
+    "Method": "CreateFeeType",
+    "RelativePath": "api/fee-types",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CampusServicesPortal.Controllers.CreateFeeTypeDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CampusServicesPortal.Controllers.FeeTypesController",
+    "Method": "UpdateFeeType",
+    "RelativePath": "api/fee-types/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "CampusServicesPortal.Controllers.UpdateFeeTypeDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CampusServicesPortal.Controllers.FeeTypesController",
+    "Method": "DeleteFeeType",
+    "RelativePath": "api/fee-types/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "CampusServicesPortal.Controllers.HostelApplicationsController",
     "Method": "SubmitApplication",
     "RelativePath": "api/hostel-applications",
@@ -636,6 +751,16 @@
         "IsRequired": true
       }
     ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CampusServicesPortal.Controllers.HostelApplicationsController",
+    "Method": "GetHostelsMasterList",
+    "RelativePath": "api/hostel-applications/hostels",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
     "ReturnTypes": []
   },
   {
@@ -750,14 +875,14 @@
   },
   {
     "ContainingType": "CampusServicesPortal.Controllers.LabBookingsController",
-    "Method": "CreateBookingHold",
-    "RelativePath": "api/labbookings",
+    "Method": "CreateHold",
+    "RelativePath": "api/lab-bookings",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
-        "Name": "request",
+        "Name": "requestDto",
         "Type": "CampusServicesPortal.DTOs.Requests.Labs.CreateLabBookingDto",
         "IsRequired": true
       }
@@ -767,8 +892,29 @@
   {
     "ContainingType": "CampusServicesPortal.Controllers.LabBookingsController",
     "Method": "CancelBooking",
-    "RelativePath": "api/labbookings/{id}",
+    "RelativePath": "api/lab-bookings/{id}",
     "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "studentId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CampusServicesPortal.Controllers.LabBookingsController",
+    "Method": "ConfirmHold",
+    "RelativePath": "api/lab-bookings/{id}/confirm",
+    "HttpMethod": "PUT",
     "IsController": true,
     "Order": 0,
     "Parameters": [
@@ -782,14 +928,108 @@
   },
   {
     "ContainingType": "CampusServicesPortal.Controllers.LabBookingsController",
-    "Method": "ConfirmBooking",
-    "RelativePath": "api/labbookings/{id}/confirm",
-    "HttpMethod": "PUT",
+    "Method": "GetLayout",
+    "RelativePath": "api/lab-bookings/layout/{labId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "labId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "date",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "timeSlot",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CampusServicesPortal.Controllers.LabBookingsController",
+    "Method": "GetStudentBookings",
+    "RelativePath": "api/lab-bookings/student/{studentId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "studentId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CampusServicesPortal.Controllers.LabsController",
+    "Method": "GetLabs",
+    "RelativePath": "api/labs",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CampusServicesPortal.Controllers.LabsController",
+    "Method": "CreateLab",
+    "RelativePath": "api/labs",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CampusServicesPortal.Controllers.CreateLabRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CampusServicesPortal.Controllers.LabsController",
+    "Method": "AddSeat",
+    "RelativePath": "api/labs/{id}/seats",
+    "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
         "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "CampusServicesPortal.Controllers.AddSeatRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CampusServicesPortal.Controllers.LabsController",
+    "Method": "RemoveSeat",
+    "RelativePath": "api/labs/{id}/seats/{seatId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "seatId",
         "Type": "System.Int32",
         "IsRequired": true
       }
@@ -810,6 +1050,16 @@
         "IsRequired": true
       }
     ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CampusServicesPortal.Controllers.NotificationsController",
+    "Method": "GetAllNotifications",
+    "RelativePath": "api/notifications/admin-audit-log",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
     "ReturnTypes": []
   },
   {
@@ -1015,6 +1265,95 @@
         "Name": "request",
         "Type": "CampusServicesPortal.DTOs.Requests.Student.RegisterStudentRequestDto",
         "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CampusServicesPortal.Controllers.VenuesController",
+    "Method": "GetVenues",
+    "RelativePath": "api/venues",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CampusServicesPortal.Controllers.VenuesController",
+    "Method": "CreateVenue",
+    "RelativePath": "api/venues",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CampusServicesPortal.Controllers.CreateVenueDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CampusServicesPortal.Controllers.VenuesController",
+    "Method": "UpdateVenue",
+    "RelativePath": "api/venues/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "CampusServicesPortal.Controllers.UpdateVenueDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CampusServicesPortal.Controllers.VenuesController",
+    "Method": "DeleteVenue",
+    "RelativePath": "api/venues/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CampusServicesPortal.Controllers.VenuesController",
+    "Method": "CheckAvailability",
+    "RelativePath": "api/venues/{id}/availability",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "from",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "to",
+        "Type": "System.DateTime",
+        "IsRequired": false
       }
     ],
     "ReturnTypes": []

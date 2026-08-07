@@ -73,8 +73,9 @@ namespace CampusServicesPortal.Repositories.Implementations
         public async Task<Student?> GetByIdAsync(int id)
         {
             return await _context.Students
-                .Include(s => s.User)
-                .FirstOrDefaultAsync(s => s.Id == id);
+            .Include(s => s.User)    // Keeps your authentication profile data intact
+            .Include(s => s.Faculty) // 🚀 THE FIX: Chains a parallel SQL JOIN to pull your FacultyId properties natively
+            .FirstOrDefaultAsync(s => s.Id == id);
         }
 
         // GET /api/students Search/Filtering Logic [Index 0.1.3]

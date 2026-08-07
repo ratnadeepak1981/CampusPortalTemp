@@ -1,4 +1,5 @@
 ﻿using CampusServicesPortal.DTOs.Requests.Certificates;
+using CampusServicesPortal.DTOs.Requests.Nortifcation;
 using CampusServicesPortal.DTOs.Responses.Certificates;
 using CampusServicesPortal.Models;
 using CampusServicesPortal.Repositories.Interfaces;
@@ -9,13 +10,15 @@ namespace CampusServicesPortal.Services.Implementations
 {
     public class CertificateService : ICertificateService
     {
-        private readonly ICertificateRepository
-            _certificateRepository;
+        private readonly ICertificateRepository _certificateRepository;
+        // 1. ADDED FIELD VARIABLE:
+        private readonly INotificationService _notificationService;
 
-        public CertificateService(
-            ICertificateRepository certificateRepository)
+        // 2. UPDATED CONSTRUCTOR METHOD SIGNATURE:
+        public CertificateService(ICertificateRepository certificateRepository, INotificationService notificationService)
         {
             _certificateRepository = certificateRepository;
+            _notificationService = notificationService; // Assigned service dependency
         }
 
         public async Task<ServiceResult<CertificateResponseDto>>
@@ -167,62 +170,55 @@ namespace CampusServicesPortal.Services.Implementations
                 .Success(response, 200);
         }
 
-        public async Task<ServiceResult<CertificateResponseDto>>
-            UpdateRequestStatusAsync(
-                int requestId,
-                UpdateCertificateStatusDto request)
+        public async Task<ServiceResult<CertificateResponseDto>> UpdateRequestStatusAsync(int requestId, UpdateCertificateStatusDto request)
         {
-            var certificateRequest =
-                await _certificateRepository
-                    .GetRequestByIdAsync(requestId);
-
+            var certificateRequest = await _certificateRepository.GetRequestByIdAsync(requestId);
             if (certificateRequest == null)
             {
-                return ServiceResult<CertificateResponseDto>
-                    .Failure(
-                        "Certificate request not found.",
-                        404);
+                return ServiceResult<CertificateResponseDto>.Failure("Certificate request not found.", 404);
             }
 
-            string? nextStatus =
-                NormalizeStatus(request.Status);
-
+            string? nextStatus = NormalizeStatus(request.Status);
             if (nextStatus == null)
             {
-                return ServiceResult<CertificateResponseDto>
-                    .Failure(
-                        "Status must be Pending, Approved, Rejected, or Ready for Collection.",
-                        400);
+                return ServiceResult<CertificateResponseDto>.Failure("Status must be Pending, Approved, Rejected, or Ready for Collection.", 400);
             }
 
-            string currentStatus =
-                NormalizeStatus(certificateRequest.Status)
-                ?? certificateRequest.Status;
-
-            bool validTransition =
-                IsValidStatusTransition(
-                    currentStatus,
-                    nextStatus);
+            string currentStatus = NormalizeStatus(certificateRequest.Status) ?? certificateRequest.Status;
+            bool validTransition = IsValidStatusTransition(currentStatus, nextStatus);
 
             if (!validTransition)
             {
-                return ServiceResult<CertificateResponseDto>
-                    .Failure(
-                        $"Invalid status change from " +
-                        $"'{currentStatus}' to '{nextStatus}'.",
-                        400);
+                return ServiceResult<CertificateResponseDto>.Failure($"Invalid status change from '{currentStatus}' to '{nextStatus}'.", 400);
             }
 
+            // 1. Progress the workflow status properties in memory
             certificateRequest.Status = nextStatus;
 
-            await _certificateRepository
-                .SaveChangesAsync();
+            // =========================================================================
+            // 🚀 AUTOMATED TRIGGER: Emits notification when marked ready for pickup
+            // =========================================================================
+            if (nextStatus == "Ready for Collection")
+            {
+                string docType = certificateRequest.CertificateType?.Name ?? "Requested Document";
 
-            return ServiceResult<CertificateResponseDto>
-                .Success(
-                    MapCertificate(certificateRequest),
-                    200);
+                // Call the decoupled internal notification service pipeline
+                await _notificationService.SendInternalNotificationAsync(new CreateNotificationDto
+                {
+                    StudentId = certificateRequest.StudentId, // Links cleanly to the affected student profile index
+                    Type = "CertificateReadyForCollection",
+                    Message = $"Your official request for a '{docType}' has been signed off and processed. It is now ready for physical collection at the Student Registrar counter office."
+                });
+            }
+            // =========================================================================
+
+            // 2. ACID ATOMIC COMMIT TRIP
+            await _certificateRepository.SaveChangesAsync();
+
+            return ServiceResult<CertificateResponseDto>.Success(MapCertificate(certificateRequest), 200);
         }
+
+
 
         private static CertificateResponseDto
             MapCertificate(

@@ -21,12 +21,24 @@ namespace CampusServicesPortal.Controllers
             _billingService = billingService;
         }
 
-        // GET /api/billing/ledger — Student: View statement statement logs [PDF: 0.1.14]
+        // GET /api/billing/ledger — Unified: View statement statement logs [PDF: 0.1.14]
         [HttpGet("ledger")]
-        public async Task<IActionResult> GetMyLedger()
+        public async Task<IActionResult> GetMyLedger([FromQuery] int? studentId)
         {
-            int studentId = GetCurrentStudentId();
-            var result = await _billingService.GetStudentLedgerAsync(studentId);
+            int targetStudentId;
+
+            // FIXED: If user is an Admin and passed an explicit query parameter, use that ID! [INDEX]
+            if (User.IsInRole("Admin") && studentId.HasValue && studentId.Value > 0)
+            {
+                targetStudentId = studentId.Value;
+            }
+            else
+            {
+                // Fallback for regular students viewing their own profile token context [INDEX]
+                targetStudentId = GetCurrentStudentId();
+            }
+
+            var result = await _billingService.GetStudentLedgerAsync(targetStudentId);
             return ProcessServiceResult(result, "Account transaction ledger statements retrieved successfully.");
         }
 
@@ -59,7 +71,6 @@ namespace CampusServicesPortal.Controllers
 
         private int GetCurrentStudentId()
         {
-            // Extracts the claims identity payload mapped by your Token Validation middleware [PDF: 0.1.2]
             var claim = User.FindFirst(ClaimTypes.NameIdentifier);
             if (claim == null)
                 throw new UnauthorizedAccessException("Claim identity configuration error: User is not authenticated.");

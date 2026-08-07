@@ -2,8 +2,9 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
-using CampusServicesPortal.DTOs.Requests.Billing;
+using CampusServicesPortal.DTOs.Requests.Billing; // Matches your exact request DTO namespace [INDEX]
 using CampusServicesPortal.DTOs.Responses.Billing;
+using CampusServicesPortal.DTOs.Requests.Nortifcation; // Maps cleanly to your CreateNotificationDto parameter model [INDEX]
 using CampusServicesPortal.Models;
 using CampusServicesPortal.Repositories.Interfaces;
 using CampusServicesPortal.Services.Interfaces;
@@ -13,135 +14,194 @@ namespace CampusServicesPortal.Services.Implementations
 {
     public class BillingService : IBillingService
     {
-        private readonly IBillingRepository _billingRepository;
+        private readonly IBillingRepository _billingRepo;
+        // Injecting centralized notification service contract architecture layer [INDEX]
+        private readonly INotificationService _notificationService;
 
-        public BillingService(IBillingRepository billingRepository)
+        public BillingService(IBillingRepository billingRepo, INotificationService notificationService)
         {
-            _billingRepository = billingRepository;
+            _billingRepo = billingRepo;
+            _notificationService = notificationService;
         }
 
+        /// <summary>
+        /// POST: Maps AssignFeeDto to distribute either individual student billing records or faculty group bulk arrays.
+        /// </summary>
         public async Task<ServiceResult<object>> AssignFeeAsync(AssignFeeDto request)
         {
-            // Check for duplicates before creating any fee records [PDF: 0.1.15]
+            if (!request.StudentId.HasValue && !request.FacultyId.HasValue)
+            {
+                return ServiceResult<object>.Failure("Invalid Assignment Scope. Supply either a StudentId or a FacultyId.", 400);
+            }
+
+            string formattedAmount = request.Amount.ToString("N2");
+            string billingPeriodClean = request.BillingPeriod.Trim();
+            string? descriptionClean = request.Description?.Trim();
+
             if (request.StudentId.HasValue)
             {
-                bool isDuplicate = await _billingRepository.HasDuplicateUnpaidFeeAsync(request.StudentId.Value, request.FeeTypeId, request.BillingPeriod);
-                if (isDuplicate)
-                    return ServiceResult<object>.Failure("Duplicate Blocked. This student already has an outstanding unpaid fee of this exact type and billing period.", 400);
+                int studentId = request.StudentId.Value;
 
-                var payment = new FeePayment
+                bool isDuplicate = await _billingRepo.HasDuplicateUnpaidFeeAsync(studentId, request.FeeTypeId, billingPeriodClean);
+                if (isDuplicate)
                 {
-                    StudentId = request.StudentId.Value,
+                    return ServiceResult<object>.Failure($"Duplicate Invoice Rejected. An outstanding invoice already exists for this student for period '{billingPeriodClean}'.", 400);
+                }
+
+                var feePayment = new FeePayment
+                {
+                    StudentId = studentId,
                     FeeTypeId = request.FeeTypeId,
                     Amount = request.Amount,
-                    BillingPeriod = request.BillingPeriod,
-                    Description = request.Description,
+                    BillingPeriod = billingPeriodClean,
+                    Description = descriptionClean,
                     Status = "Outstanding"
                 };
 
-                await _billingRepository.AddFeePaymentAsync(payment);
-                await _billingRepository.SaveChangesAsync();
-                return ServiceResult<object>.Success(new { Message = "Individual university fee successfully assigned." }, 201);
-            }
+                await _billingRepo.AddFeePaymentAsync(feePayment);
 
-            if (request.FacultyId.HasValue)
+                // AUTOMATED TRIGGER: Stage single-student notification inside the transaction context cache [INDEX]
+                await _notificationService.SendInternalNotificationAsync(new CreateNotificationDto
+                {
+                    StudentId = studentId,
+                    Type = "NewFeeAssigned",
+                    Message = $"New Invoice Issued: An outstanding university charge (Period: {billingPeriodClean}) amounting to LKR {formattedAmount} has been posted to your account."
+                });
+
+                await _billingRepo.SaveChangesAsync();
+
+                var completeRecord = await _billingRepo.GetFeePaymentByIdAsync(feePayment.Id);
+                return ServiceResult<object>.Success(MapToResponseDto(completeRecord!), 201);
+            }
+            else
             {
-                var students = await _billingRepository.GetStudentsByFacultyIdAsync(request.FacultyId.Value);
-                var bulkInvoices = new List<FeePayment>();
+                int facultyId = request.FacultyId!.Value;
 
-                foreach (var student in students)
+                var studentCohortList = await _billingRepo.GetStudentsByFacultyIdAsync(facultyId);
+                if (studentCohortList == null || !studentCohortList.Any())
                 {
-                    // Business Rule #15: Bulk assignment must not create duplicate unpaid fee items [PDF: 0.1.15]
-                    bool isDuplicate = await _billingRepository.HasDuplicateUnpaidFeeAsync(student.Id, request.FeeTypeId, request.BillingPeriod);
-                    if (!isDuplicate)
+                    return ServiceResult<object>.Failure("No active student records matched the target faculty group selection filter.", 404);
+                }
+
+                foreach (var student in studentCohortList)
+                {
+                    bool hasDuplicate = await _billingRepo.HasDuplicateUnpaidFeeAsync(student.Id, request.FeeTypeId, billingPeriodClean);
+                    if (hasDuplicate) continue;
+
+                    var feePayment = new FeePayment
                     {
-                        bulkInvoices.Add(new FeePayment
-                        {
-                            StudentId = student.Id,
-                            FeeTypeId = request.FeeTypeId,
-                            Amount = request.Amount,
-                            BillingPeriod = request.BillingPeriod,
-                            Description = request.Description,
-                            Status = "Outstanding"
-                        });
-                    }
+                        StudentId = student.Id,
+                        FeeTypeId = request.FeeTypeId,
+                        Amount = request.Amount,
+                        BillingPeriod = billingPeriodClean,
+                        Description = descriptionClean,
+                        Status = "Outstanding"
+                    };
+
+                    await _billingRepo.AddFeePaymentAsync(feePayment);
+
+                    // AUTOMATED TRIGGER: Loop and stage individual notifications for bulk cohorts concurrently [INDEX]
+                    await _notificationService.SendInternalNotificationAsync(new CreateNotificationDto
+                    {
+                        StudentId = student.Id,
+                        Type = "NewFeeAssigned",
+                        Message = $"New Invoice Issued: An outstanding institutional charge (Period: {billingPeriodClean}) has been posted to your account ledger. Amount: LKR {formattedAmount}."
+                    });
                 }
 
-                if (bulkInvoices.Any())
-                {
-                    await _billingRepository.AddFeePaymentsBulkAsync(bulkInvoices);
-                    await _billingRepository.SaveChangesAsync();
-                }
-
-                return ServiceResult<object>.Success(new { Message = $"Bulk generation run complete. Allocated {bulkInvoices.Count} non-duplicate records." }, 201);
+                await _billingRepo.SaveChangesAsync();
+                return ServiceResult<object>.Success(new { Message = "Bulk assignment run completed successfully." }, 201);
             }
-
-            return ServiceResult<object>.Failure("Invalid target profiles. Specify a valid StudentId or FacultyId parameter.", 400);
         }
 
-
+        /// <summary>
+        /// POST: Generates an individual library/lab penalty sanction charge fine record [INDEX].
+        /// </summary>
         public async Task<ServiceResult<object>> IssueLabFineAsync(GenerateLabFineDto request)
         {
-            // Pre-seeded identifier index mapping for Lab Fines in your catalog [PDF: 0.1.16]
-            int labFineTypeId = 4;
-
-            var fineRecord = new FeePayment
+            var feePayment = new FeePayment
             {
                 StudentId = request.StudentId,
-                FeeTypeId = labFineTypeId,
+                FeeTypeId = 4, // Defaults to your system's master Lab Fine Type Id database row entry [INDEX]
                 Amount = request.Amount,
-                BillingPeriod = "2026/2027 - Sem 1", // Standard system fallback string setting
-                Description = $"[Laboratory Sanction] {request.Reason}",
+                BillingPeriod = DateTime.UtcNow.Year.ToString() + " - Fine",
+                Description = request.Reason.Trim(), // Maps cleanly to your model's Reason property field
                 Status = "Outstanding"
             };
 
-            await _billingRepository.AddFeePaymentAsync(fineRecord);
-            await _billingRepository.SaveChangesAsync();
+            await _billingRepo.AddFeePaymentAsync(feePayment);
 
-            return ServiceResult<object>.Success(new { Message = "Laboratory regulatory fine issued and logged successfully." }, 201);
+            // AUTOMATED TRIGGER: Stage lab fine alert inside your shared transaction memory pool [INDEX]
+            string formattedAmount = request.Amount.ToString("N2");
+            await _notificationService.SendInternalNotificationAsync(new CreateNotificationDto
+            {
+                StudentId = request.StudentId, // Securely targets exclusively the single affected student account profile [INDEX]
+                Type = "NewFeeAssigned",
+                Message = $"Penalty Notice: A laboratory fine amounting to LKR {formattedAmount} has been added to your profile ledger. Reason: \"{feePayment.Description}\"."
+            });
+
+            await _billingRepo.SaveChangesAsync();
+
+            var completeRecord = await _billingRepo.GetFeePaymentByIdAsync(feePayment.Id);
+            return ServiceResult<object>.Success(MapToResponseDto(completeRecord!), 201);
         }
 
-
+        /// <summary>
+        /// PUT: Simulates marking an outstanding fee as settled [INDEX].
+        /// </summary>
         public async Task<ServiceResult<FeePaymentResponseDto>> ProcessPaymentAsync(int paymentId, int studentId)
         {
-            var fee = await _billingRepository.GetFeePaymentByIdAsync(paymentId);
-            if (fee == null)
-                return ServiceResult<FeePaymentResponseDto>.Failure("Target invoice billing statement was not found.", 404);
+            // FIXED: Param sequences aligned perfectly with your IBillingService layout contract (paymentId, studentId)
+            var feePayment = await _billingRepo.GetFeePaymentByIdAsync(paymentId);
+            if (feePayment == null || feePayment.StudentId != studentId)
+            {
+                return ServiceResult<FeePaymentResponseDto>.Failure("Target statement invoice record not found.", 404);
+            }
 
-            if (fee.StudentId != studentId)
-                return ServiceResult<FeePaymentResponseDto>.Failure("Access Denied. Identity footprint context mismatches resource ownership.", 403);
+            if (feePayment.Status.Equals("Paid", StringComparison.OrdinalIgnoreCase))
+            {
+                return ServiceResult<FeePaymentResponseDto>.Failure("Transaction Aborted. This specific invoice balance has already been settled.", 400);
+            }
 
-            // Consolidated rule: Prevent duplicate settlements on clear funds [PDF: 0.1.14]
-            if (fee.Status == "Paid")
-                return ServiceResult<FeePaymentResponseDto>.Failure("This financial invoice line item is already paid and cleared.", 400);
+            // Progress tracking variables inside tracking context memory
+            feePayment.Status = "Paid";
+            feePayment.PaidAt = DateTime.UtcNow;
 
-            // Execute mock payment processing checkout simulation block [PDF: 0.1.14]
-            fee.Status = "Paid";
-            fee.PaidAt = DateTime.UtcNow;
+            // AUTOMATED TRIGGER: Emit successful settlement transaction alert notification [INDEX]
+            string feeName = feePayment.FeeType?.Name ?? "Institutional Charge";
+            await _notificationService.SendInternalNotificationAsync(new CreateNotificationDto
+            {
+                StudentId = studentId,
+                Type = "FeePaymentSettled",
+                Message = $"Payment Confirmed! Your transaction clearing LKR {feePayment.Amount.ToString("N2")} for '{feeName}' has been successfully verified."
+            });
 
-            await _billingRepository.SaveChangesAsync();
-            return ServiceResult<FeePaymentResponseDto>.Success(MapToResponseDto(fee), 200);
+            await _billingRepo.SaveChangesAsync();
+            return ServiceResult<FeePaymentResponseDto>.Success(MapToResponseDto(feePayment), 200);
         }
 
+        /// <summary>
+        /// GET: Compiles outstanding statements ledger summary charts [INDEX].
+        /// </summary>
         public async Task<ServiceResult<IEnumerable<FeePaymentResponseDto>>> GetStudentLedgerAsync(int studentId)
         {
-            var fees = await _billingRepository.GetOutstandingFeesByStudentIdAsync(studentId);
-            var response = fees.Select(MapToResponseDto);
-            return ServiceResult<IEnumerable<FeePaymentResponseDto>>.Success(response, 200);
+            var historyRecords = await _billingRepo.GetOutstandingFeesByStudentIdAsync(studentId);
+            var mappedDtos = historyRecords.Select(MapToResponseDto);
+            return ServiceResult<IEnumerable<FeePaymentResponseDto>>.Success(mappedDtos, 200);
         }
 
-        private static FeePaymentResponseDto MapToResponseDto(FeePayment fee)
+        private static FeePaymentResponseDto MapToResponseDto(FeePayment src)
         {
             return new FeePaymentResponseDto
             {
-                Id = fee.Id,
-                StudentId = fee.StudentId,
-                FeeTypeName = fee.FeeType?.Name ?? "Academic Fee Allocation",
-                Amount = fee.Amount,
-                BillingPeriod = fee.BillingPeriod,
-                Description = fee.Description,
-                Status = fee.Status,
-                PaidAt = fee.PaidAt
+                Id = src.Id,
+                StudentId = src.StudentId,
+                FeeTypeName = src.FeeType?.Name ?? "General University Fee",
+                Amount = src.Amount,
+                BillingPeriod = src.BillingPeriod,
+                Description = src.Description,
+                Status = src.Status,
+                PaidAt = src.PaidAt
             };
         }
     }

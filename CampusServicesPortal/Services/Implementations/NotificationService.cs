@@ -2,6 +2,7 @@
 using CampusServicesPortal.DTOs.Responses.MasterData;
 using CampusServicesPortal.Models;
 using CampusServicesPortal.Repositories;
+using CampusServicesPortal.Repositories.Interfaces; // Fixed namespace mapping parameter references
 using CampusServicesPortal.Services.Interfaces;
 using CampusServicesPortal.Wrappers;
 using System;
@@ -18,6 +19,12 @@ namespace CampusServicesPortal.Services.Implementations
         public NotificationService(INotificationRepository repository)
         {
             _repository = repository;
+        }
+
+        public async Task<IEnumerable<Notification>> GetAllNotificationsAsync()
+        {
+            // Calls the new repository tracking data query method we created
+            return await _repository.GetAllAsync();
         }
 
         public async Task<ServiceResult<IEnumerable<NotificationResponseDto>>> GetStudentNotificationsAsync(int studentId)
@@ -45,7 +52,10 @@ namespace CampusServicesPortal.Services.Implementations
 
             notification.IsRead = true;
 
+            // Stage modification parameters inside EF tracking memory pool context
             await _repository.UpdateAsync(notification);
+
+            // FIXED: Independent sub-page state changes retain explicit standalone commits [INDEX]
             await _repository.SaveChangesAsync();
 
             return ServiceResult<object>.Success(new { Message = "Notification marked as read successfully." }, 200);
@@ -62,10 +72,14 @@ namespace CampusServicesPortal.Services.Implementations
                 CreatedAt = DateTime.UtcNow
             };
 
+            // 1. Stage the notification insertion into the shared AppDbContext cache pool [INDEX]
             await _repository.AddAsync(notification);
-            await _repository.SaveChangesAsync();
 
-            return ServiceResult<object>.Success(new { Message = "Internal system event notification dispatched." }, 201);
+            // 2. FIXED: REMOVED the redundant intermediate SaveChangesAsync() call [INDEX]
+            // This leaves the parent service orchestrator (e.g., HostelService) to commit everything 
+            // together in a single transaction round-trip! [INDEX]
+
+            return ServiceResult<object>.Success(new { Message = "Internal system event notification staged safely." }, 201);
         }
     }
 }

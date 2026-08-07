@@ -17,6 +17,21 @@ namespace CampusServicesPortal.Controllers
             _notificationService = notificationService;
         }
 
+        [HttpGet("admin-audit-log")]
+        public async Task<IActionResult> GetAllNotifications()
+        {
+            try
+            {
+                // Consumes the application service layer architecture cleanly
+                var auditLog = await _notificationService.GetAllNotificationsAsync();
+                return Ok(auditLog);
+            }
+            catch (System.Exception ex)
+            {
+                return StatusCode(500, $"Internal database logging failure: {ex.Message}");
+            }
+        }
+
         // GET /api/notifications/student/{studentId} — List a student's notifications, newest first [PDF: 0.1.16]
         [HttpGet("student/{studentId}")]
         public async Task<IActionResult> GetMyNotifications(int studentId)

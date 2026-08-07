@@ -23,18 +23,19 @@ namespace CampusServicesPortal.Services.Implementations
         {
             _logger.LogInformation("Native Background Service initialized.");
 
-            // Rule #12: Sweeper daemon loops explicitly every 60 seconds
+            // Rule #12: Sweeper daemon loops explicitly every 60 seconds [0.12]
             while (!stoppingToken.IsCancellationRequested)
             {
                 try
                 {
                     using (var scope = _scopeFactory.CreateScope())
                     {
-                        // 1. Process Lab Reservation Expirations
-                        var labService = scope.ServiceProvider.GetRequiredService<ILabService>();
-                        await labService.ProcessExpiredHoldsAsync();
+                        // 1. Process Lab Reservation Expirations [0.12]
+                        // FIX: Request ILabBookingService instead of ILabService
+                        var labBookingService = scope.ServiceProvider.GetRequiredService<ILabBookingService>();
+                        await labBookingService.ProcessExpiredHoldsAsync();
 
-                        // 2. Process Event Registration Expirations
+                        // 2. Process Event Registration Expirations [0.12]
                         var eventService = scope.ServiceProvider.GetRequiredService<IEventService>();
                         await eventService.ProcessExpiredHoldsAsync();
                     }

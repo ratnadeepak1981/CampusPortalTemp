@@ -1,4 +1,5 @@
 ﻿using CampusServicesPortal.DTOs.Requests.Complaints;
+using CampusServicesPortal.DTOs.Requests.Nortifcation;
 using CampusServicesPortal.DTOs.Responses.Complaints;
 using CampusServicesPortal.Models;
 using CampusServicesPortal.Repositories.Interfaces;
@@ -9,23 +10,20 @@ namespace CampusServicesPortal.Services.Implementations
 {
     public class ComplaintService : IComplaintService
     {
-        private readonly IComplaintRepository
-            _complaintRepository;
+        private readonly IComplaintRepository _complaintRepository;
+        // Injecting centralized notification service contract architecture layer [INDEX]
+        private readonly INotificationService _notificationService;
 
-        public ComplaintService(
-            IComplaintRepository complaintRepository)
+        public ComplaintService(IComplaintRepository complaintRepository, INotificationService notificationService)
         {
             _complaintRepository = complaintRepository;
+            _notificationService = notificationService;
         }
 
         public async Task<ServiceResult<ComplaintResponseDto>>
-            SubmitComplaintAsync(
-                int studentId,
-                SubmitComplaintDto request)
+            SubmitComplaintAsync(int studentId, SubmitComplaintDto request)
         {
-            bool studentExists =
-                await _complaintRepository
-                    .StudentExistsAsync(studentId);
+            bool studentExists =  await _complaintRepository.StudentExistsAsync(studentId);
 
             if (!studentExists)
             {
@@ -33,24 +31,16 @@ namespace CampusServicesPortal.Services.Implementations
                     .Failure("Student not found.", 404);
             }
 
-            var category =
-                await _complaintRepository
-                    .GetCategoryByIdAsync(request.CategoryId);
+            var category =await _complaintRepository.GetCategoryByIdAsync(request.CategoryId);
 
             if (category == null)
             {
-                return ServiceResult<ComplaintResponseDto>
-                    .Failure(
-                        "Complaint category not found.",
-                        404);
+                return ServiceResult<ComplaintResponseDto> .Failure("Complaint category not found.",404);
             }
 
             if (!category.IsActive)
             {
-                return ServiceResult<ComplaintResponseDto>
-                    .Failure(
-                        "The selected complaint category is inactive.",
-                        400);
+                return ServiceResult<ComplaintResponseDto>.Failure("The selected complaint category is inactive.",400);
             }
 
             var complaint = new Complaint
@@ -62,25 +52,18 @@ namespace CampusServicesPortal.Services.Implementations
                 CreatedAt = DateTime.UtcNow
             };
 
-            await _complaintRepository
-                .AddComplaintAsync(complaint);
+            await _complaintRepository.AddComplaintAsync(complaint);
 
             await _complaintRepository.SaveChangesAsync();
 
-            var savedComplaint =
-                await _complaintRepository
-                    .GetComplaintByIdAsync(complaint.Id);
+            var savedComplaint =await _complaintRepository.GetComplaintByIdAsync(complaint.Id);
 
-            var response =
-                MapComplaint(savedComplaint ?? complaint);
+            var response =MapComplaint(savedComplaint ?? complaint);
 
-            return ServiceResult<ComplaintResponseDto>
-                .Success(response, 201);
+            return ServiceResult<ComplaintResponseDto>.Success(response, 201);
         }
 
-        public async Task<ServiceResult<
-            IEnumerable<ComplaintResponseDto>>>
-            GetStudentComplaintsAsync(int studentId)
+        public async Task<ServiceResult<IEnumerable<ComplaintResponseDto>>> GetStudentComplaintsAsync(int studentId)
         {
             bool studentExists =
                 await _complaintRepository
@@ -106,9 +89,7 @@ namespace CampusServicesPortal.Services.Implementations
                 .Success(response, 200);
         }
 
-        public async Task<ServiceResult<
-            IEnumerable<ComplaintResponseDto>>>
-            GetComplaintsAsync(string? status)
+        public async Task<ServiceResult< IEnumerable<ComplaintResponseDto>>> GetComplaintsAsync(string? status)
         {
             string? normalizedStatus = null;
 
@@ -126,79 +107,69 @@ namespace CampusServicesPortal.Services.Implementations
                 }
             }
 
-            var complaints =
-                await _complaintRepository
+            var complaints =await _complaintRepository
                     .GetComplaintsAsync(normalizedStatus);
 
-            var response = complaints
-                .Select(MapComplaint)
-                .ToList();
+            var response = complaints.Select(MapComplaint).ToList();
 
-            return ServiceResult<
-                IEnumerable<ComplaintResponseDto>>
-                .Success(response, 200);
+            return ServiceResult<IEnumerable<ComplaintResponseDto>>.Success(response, 200);
         }
 
-        public async Task<ServiceResult<ComplaintResponseDto>>
-            UpdateComplaintStatusAsync(
-                int complaintId,
-                UpdateComplaintStatusDto request)
+        public async Task<ServiceResult<ComplaintResponseDto>> UpdateComplaintStatusAsync(int complaintId, UpdateComplaintStatusDto request)
         {
-            var complaint =
-                await _complaintRepository
-                    .GetComplaintByIdAsync(complaintId);
-
+            // 1. Fetch the tracking record using your existing repository method
+            var complaint = await _complaintRepository.GetComplaintByIdAsync(complaintId);
             if (complaint == null)
             {
-                return ServiceResult<ComplaintResponseDto>
-                    .Failure("Complaint not found.", 404);
+                return ServiceResult<ComplaintResponseDto>.Failure("Grievance case profile record not found.", 404);
             }
 
-            var nextStatus =
-                NormalizeStatus(request.Status);
-
-            if (nextStatus == null)
+            string incomingStatus = request.Status.Trim();
+            if (incomingStatus != "In Progress" && incomingStatus != "Resolved" && incomingStatus != "Rejected")
             {
-                return ServiceResult<ComplaintResponseDto>
-                    .Failure(
-                        "Status must be Pending, In Progress, or Resolved.",
-                        400);
+                return ServiceResult<ComplaintResponseDto>.Failure("Invalid status parameter. Status must be 'In Progress', 'Resolved', or 'Rejected'.", 400);
             }
 
-            bool validTransition =
-                IsValidStatusTransition(
-                    complaint.Status,
-                    nextStatus);
+            // 2. Mutate the tracked properties (EF Core tracks this change in memory automatically!)
+            complaint.Status = incomingStatus;
+            complaint.ResolutionNote = request.ResolutionNote?.Trim();
 
-            if (!validTransition)
+            // 3. AUTOMATED TRIGGER: Resolve notification text parameters dynamically
+            string cleanRemarksSnippet = !string.IsNullOrWhiteSpace(complaint.ResolutionNote)
+                ? $" Resolution Note: \"{complaint.ResolutionNote}\""
+                : "";
+
+            string descriptionPreview = complaint.Description.Length > 40
+                ? complaint.Description.Substring(0, 37) + "..."
+                : complaint.Description;
+
+            string notificationMessage = incomingStatus switch
             {
-                return ServiceResult<ComplaintResponseDto>
-                    .Failure(
-                        $"Invalid status change from " +
-                        $"'{complaint.Status}' to '{nextStatus}'. " +
-                        "Use Pending -> In Progress -> Resolved.",
-                        400);
-            }
+                "In Progress" => $"Maintenance Update: Your logged grievance ticket regarding '{descriptionPreview}' has been reviewed and is now officially In Progress.{cleanRemarksSnippet}",
+                "Resolved" => $"Resolution Confirmed: Your submitted complaint regarding '{descriptionPreview}' has been successfully resolved and closed.{cleanRemarksSnippet}",
+                "Rejected" => $"Ticket Notice: Your logged complaint regarding '{descriptionPreview}' was rejected by the administration team.{cleanRemarksSnippet}",
+                _ => $"Your submitted complaint ticket status has been updated to {incomingStatus}."
+            };
 
-            complaint.Status = nextStatus;
+            // Stage the new notification alert model into the same tracking cache pool
+            await _notificationService.SendInternalNotificationAsync(new CreateNotificationDto
+            {
+                StudentId = complaint.StudentId,
+                Type = "ComplaintStatusUpdated",
+                Message = notificationMessage
+            });
 
-            complaint.ResolutionNote =
-                string.IsNullOrWhiteSpace(
-                    request.ResolutionNote)
-                    ? null
-                    : request.ResolutionNote.Trim();
-
+            // 4. ACID ATOMIC SCOPE RECONCILIATION FLUSH
+            // Uses your existing repository save method to commit BOTH changes inside a single SQL transaction block!
             await _complaintRepository.SaveChangesAsync();
 
-            return ServiceResult<ComplaintResponseDto>
-                .Success(
-                    MapComplaint(complaint),
-                    200);
+            return ServiceResult<ComplaintResponseDto>.Success(MapComplaint(complaint), 200);
         }
 
-        public async Task<ServiceResult<
-            IEnumerable<ComplaintCategoryResponseDto>>>
-            GetActiveCategoriesAsync()
+
+
+
+        public async Task<ServiceResult<IEnumerable<ComplaintCategoryResponseDto>>> GetActiveCategoriesAsync()
         {
             var categories =
                 await _complaintRepository
@@ -213,10 +184,7 @@ namespace CampusServicesPortal.Services.Implementations
                 .Success(response, 200);
         }
 
-        public async Task<
-            ServiceResult<ComplaintCategoryResponseDto>>
-            CreateCategoryAsync(
-                CreateComplaintCategoryDto request)
+        public async Task<ServiceResult<ComplaintCategoryResponseDto>> CreateCategoryAsync(CreateComplaintCategoryDto request)
         {
             string name = request.Name.Trim();
 
@@ -253,9 +221,7 @@ namespace CampusServicesPortal.Services.Implementations
 
         public async Task<
             ServiceResult<ComplaintCategoryResponseDto>>
-            UpdateCategoryAsync(
-                int categoryId,
-                UpdateComplaintCategoryDto request)
+            UpdateCategoryAsync(int categoryId,UpdateComplaintCategoryDto request)
         {
             var category =
                 await _complaintRepository
@@ -301,8 +267,7 @@ namespace CampusServicesPortal.Services.Implementations
                     200);
         }
 
-        public async Task<ServiceResult<bool>>
-            DeleteCategoryAsync(int categoryId)
+        public async Task<ServiceResult<bool>> DeleteCategoryAsync(int categoryId)
         {
             var category =
                 await _complaintRepository
@@ -341,8 +306,7 @@ namespace CampusServicesPortal.Services.Implementations
                 .Success(true, 200);
         }
 
-        private static ComplaintResponseDto
-            MapComplaint(Complaint complaint)
+        private static ComplaintResponseDto MapComplaint(Complaint complaint)
         {
             return new ComplaintResponseDto
             {

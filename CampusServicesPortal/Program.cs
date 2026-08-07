@@ -1,4 +1,4 @@
-﻿using CampusServicesPortal.Application.Interfaces.Repositories;
+using CampusServicesPortal.Application.Interfaces.Repositories;
 using CampusServicesPortal.Data;
 using CampusServicesPortal.Infrastructure.Repositories;
 using CampusServicesPortal.Repositories;
@@ -28,6 +28,17 @@ namespace CampusServicesPortal
             // Add services to the container.
             builder.Services.AddControllers();
             builder.Services.AddEndpointsApiExplorer();
+
+            builder.Services.AddCors(options =>
+            {
+                options.AddPolicy("AllowAll", policy =>
+                {
+                    policy.AllowAnyOrigin()
+                          .AllowAnyHeader()
+                          .AllowAnyMethod();
+                });
+            });
+
 
             // 🛠️ Configured: Rich Swagger UI with active Bearer Token Security Locking [PDF: 0.1.20]
             builder.Services.AddSwaggerGen(c =>
@@ -82,15 +93,28 @@ namespace CampusServicesPortal
             builder.Services.AddScoped<IHostelRepository, HostelRepository>();
             builder.Services.AddScoped<IHostelService, HostelService>();
 
-            // Module 3: Lab Reservations Registrations [PDF: 0.1.8]
+          
+           // Module 3: Lab Reservations Registrations [PDF: 0.1.8]
             builder.Services.AddScoped<ILabRepository, LabRepository>();
-            builder.Services.AddScoped<ILabService, LabService>();
+            builder.Services.AddScoped<ILabBookingRepository, LabBookingRepository>();
 
-            // Module 4: Event Scheduling Registrations [PDF: 0.1.9]
+            // --- Register your Split Services ---
+            builder.Services.AddScoped<ILabService, LabService>();
+            builder.Services.AddScoped<ILabBookingService, LabBookingService>(); // <-- FIX: Add this line!
+
+            // --- Register the Background Daemon Worker Job ---
+            builder.Services.AddHostedService<BookingExpiryWorker>();
+
+
+            // Module 4: Event & Venue Scheduling Registrations [PDF: 0.1.9]
+            builder.Services.AddScoped<IVenueRepository, VenueRepository>();
+            builder.Services.AddScoped<IVenueService, VenueService>();
             builder.Services.AddScoped<IEventRepository, EventRepository>();
             builder.Services.AddScoped<IEventService, EventService>();
 
             // Module 7: Fees and Collections Billing Registrations [PDF: 0.1.14]
+            builder.Services.AddScoped<IFeeTypeRepository, FeeTypeRepository>();
+            builder.Services.AddScoped<IFeeTypeService, FeeTypeService>();
             builder.Services.AddScoped<IBillingRepository, BillingRepository>();
             builder.Services.AddScoped<IBillingService, BillingService>();
 
@@ -165,6 +189,21 @@ namespace CampusServicesPortal
                 app.UseSwagger();
                 app.UseSwaggerUI();
             }
+            // Enable the policy globally
+            app.UseCors("AllowAll");
+
+            var frontendPath = Path.Combine(builder.Environment.ContentRootPath, "frontend");
+            if (Directory.Exists(frontendPath))
+            {
+                app.UseStaticFiles(new StaticFileOptions
+                {
+                    FileProvider = new Microsoft.Extensions.FileProviders.PhysicalFileProvider(frontendPath),
+                    RequestPath = ""
+                });
+            }
+
+            app.UseDefaultFiles();
+            app.UseStaticFiles();
 
             app.UseHttpsRedirection();
 

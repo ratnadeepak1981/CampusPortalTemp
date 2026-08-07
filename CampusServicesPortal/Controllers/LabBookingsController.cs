@@ -1,75 +1,70 @@
-﻿using System;
-using System.Security.Claims;
+using System;
+using System.Collections.Generic;
 using System.Threading.Tasks;
-using Microsoft.AspNetCore.Authorization;
-using Microsoft.AspNetCore.Mvc;
 using CampusServicesPortal.DTOs.Requests.Labs;
-using CampusServicesPortal.DTOs.Responses.Labs;
 using CampusServicesPortal.Services.Interfaces;
+using Microsoft.AspNetCore.Mvc;
 
-namespace CampusServicesPortal.Controllers
+namespace CampusServicesPortal.Controllers;
+
+[ApiController]
+[Route("api/lab-bookings")]
+public class LabBookingsController : BaseApiController
 {
-    [Authorize]
-    [Route("api/labbookings")] // Enforces mandatory attribute routing for the ApiController engine
-    public class LabBookingsController : BaseApiController
+    private readonly ILabBookingService _bookingService;
+
+    public LabBookingsController(ILabBookingService bookingService)
     {
-        private readonly ILabService _labService;
+        _bookingService = bookingService;
+    }
 
-        public LabBookingsController(ILabService labService)
+    [HttpGet("student/{studentId:int}")]
+    public async Task<IActionResult> GetStudentBookings(int studentId)
+    {
+        var userBookings = await _bookingService.GetStudentBookingsAsync(studentId);
+        return ProcessServiceResult(Wrappers.ServiceResult<object>.Success(userBookings, 200), "Student lab bookings retrieved.");
+    }
+
+    [HttpGet("layout/{labId:int}")]
+    public async Task<IActionResult> GetLayout(int labId, [FromQuery] DateTime? date, [FromQuery] string? timeSlot)
+    {
+        try
         {
-            _labService = labService;
+            var targetDate = date ?? DateTime.Today;
+            var targetSlot = string.IsNullOrWhiteSpace(timeSlot) ? "09:00 - 11:00 AM" : timeSlot;
+            var gridMatrix = await _bookingService.GetLabLayoutMatrixAsync(labId, targetDate, targetSlot);
+            return ProcessServiceResult(Wrappers.ServiceResult<object>.Success(gridMatrix, 200), "Lab layout grid matrix retrieved.");
         }
+        catch (KeyNotFoundException ex) { return NotFound(ex.Message); }
+        catch (Exception ex) { return BadRequest(ex.Message); }
+    }
 
-        // POST /api/labbookings — Create a 15-minute temporary reservation hold (Rule #2 & #12)
-        [HttpPost]
-        public async Task<IActionResult> CreateBookingHold([FromBody] CreateLabBookingDto request)
+    [HttpPost]
+    public async Task<IActionResult> CreateHold([FromBody] CreateLabBookingDto requestDto)
+    {
+        try
         {
-            int studentId = GetCurrentStudentId();
-            var result = await _labService.CreateBookingHoldAsync(studentId, request);
-            return ProcessServiceResult(result, "Laboratory workstation lease hold initialized successfully.");
+            var holdResult = await _bookingService.CreateReservationHoldAsync(requestDto);
+            return ProcessServiceResult(Wrappers.ServiceResult<object>.Success(holdResult, 201), "Lab seat hold placed successfully.");
         }
+        catch (ArgumentException ex) { return BadRequest(ex.Message); }
+        catch (InvalidOperationException ex) { return BadRequest(ex.Message); }
+        catch (KeyNotFoundException ex) { return NotFound(ex.Message); }
+    }
 
-        // PUT /api/labbookings/{id}/confirm — Finalize a held booking to 'Confirmed'
-        [HttpPut("{id}/confirm")]
-        public async Task<IActionResult> ConfirmBooking(int id)
-        {
-            int studentId = GetCurrentStudentId();
-            var result = await _labService.ConfirmBookingAsync(id, studentId);
-            return ProcessServiceResult(result, "Laboratory workstation reservation finalized and confirmed successfully.");
-        }
+    [HttpPut("{id:int}/confirm")]
+    public async Task<IActionResult> ConfirmHold(int id)
+    {
+        var success = await _bookingService.ConfirmBookingAsync(id);
+        if (!success) return BadRequest("Lock window expired or hold reservation context missing.");
+        return ProcessServiceResult(Wrappers.ServiceResult<object>.Success(new { Message = "Booking confirmed." }, 200), "Lab booking confirmed.");
+    }
 
-        // DELETE /api/labbookings/{id} — Cancel an existing active booking slot (Rule #8)
-        [HttpDelete("{id}")]
-        public async Task<IActionResult> CancelBooking(int id)
-        {
-            int studentId = GetCurrentStudentId();
-            var result = await _labService.CancelBookingAsync(id, studentId);
-            return ProcessServiceResult(result, "Laboratory session allocation slot cancelled successfully.");
-        }
-
-        /// <summary>
-        /// Safely extracts the authenticated student's unique identity database anchor from JWT claims.
-        /// </summary>
-        private int GetCurrentStudentId()
-        {
-            
-           
-            var nameIdentifierClaim = User.FindFirst(ClaimTypes.NameIdentifier)?.Value;
-
-            if (string.IsNullOrEmpty(nameIdentifierClaim) || !int.TryParse(nameIdentifierClaim, out int studentId))
-            {
-                var subClaim = User.FindFirst("sub")?.Value;
-                if (!string.IsNullOrEmpty(subClaim) && int.TryParse(subClaim, out studentId))
-                {
-                    return studentId;
-                }
-
-                throw new UnauthorizedAccessException("Identity verification failed. Invalid student token context.");
-            }
-
-            return studentId;
-          
-            
-        }
+    [HttpDelete("{id:int}")]
+    public async Task<IActionResult> CancelBooking(int id, [FromQuery] int studentId)
+    {
+        var success = await _bookingService.CancelBookingAsync(id, studentId);
+        if (!success) return BadRequest("Cancellation rejected. Ensure ownership validation criteria match.");
+        return ProcessServiceResult(Wrappers.ServiceResult<object>.Success(new { Message = "Booking cancelled." }, 200), "Lab booking cancelled.");
     }
 }

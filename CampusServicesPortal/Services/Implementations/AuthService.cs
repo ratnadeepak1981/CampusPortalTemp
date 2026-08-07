@@ -46,7 +46,8 @@ namespace CampusServicesPortal.Services.Implementations
                     return ServiceResult<AuthResponseDto>.Failure("Authentication Failed. This student portal account has been deactivated.", 403);
             }
 
-            var tokenString = GenerateJwtToken(user);
+            var tokenString = GenerateJwtToken(user, student?.Id ?? 0); //  Fixed! Passes student ID
+
 
             var response = new AuthResponseDto
             {
@@ -241,16 +242,17 @@ namespace CampusServicesPortal.Services.Implementations
             return ServiceResult<object>.Success(new { Message = "Student account profile has been reactivated successfully." }, 200);
         }
 
-        private string GenerateJwtToken(User user)
+        private string GenerateJwtToken(User user, int studentId)
         {
             var tokenHandler = new JwtSecurityTokenHandler();
 
-            // 🛠️ FIX: Read the exact dynamic key string from your appsettings configuration file
+            // Read the exact dynamic key string from your appsettings configuration file
             var key = Encoding.UTF8.GetBytes(_config["Jwt:Key"] ?? throw new InvalidOperationException("JWT Secret Key is not configured."));
 
             var claims = new List<Claim>
             {
-                new Claim(ClaimTypes.NameIdentifier, user.Id.ToString()),
+                 // 🛠️ FIX: If the user is a student, embed their real Student table Id. Otherwise, fallback to user.Id for Admins [PDF: 0.1.19]
+                new Claim(ClaimTypes.NameIdentifier, user.Role == "Student" ? studentId.ToString() : user.Id.ToString()),
                 new Claim(ClaimTypes.Email, user.Email),
                 new Claim(ClaimTypes.Role, user.Role)
             };
@@ -260,7 +262,7 @@ namespace CampusServicesPortal.Services.Implementations
                 Subject = new ClaimsIdentity(claims),
                 Expires = DateTime.UtcNow.AddDays(7),
 
-                // 🛠️ FIX: Explicitly append the matching Issuer and Audience configurations into the token descriptor shell
+                // Explicitly append the matching Issuer and Audience configurations into the token descriptor shell
                 Issuer = _config["Jwt:Issuer"],
                 Audience = _config["Jwt:Audience"],
 
@@ -270,6 +272,7 @@ namespace CampusServicesPortal.Services.Implementations
             var token = tokenHandler.CreateToken(tokenDescriptor);
             return tokenHandler.WriteToken(token);
         }
+
 
 
         private bool VerifyPasswordHash(string password, string storedHash)

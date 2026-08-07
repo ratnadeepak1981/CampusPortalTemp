@@ -1,0 +1,429 @@
+{
+  "Files": [
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\assets\\styles\\components.css",
+      "PackagePath": "staticwebassets\\assets\\styles\\components.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\assets\\styles\\index.css",
+      "PackagePath": "staticwebassets\\assets\\styles\\index.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\assets\\styles\\layout.css",
+      "PackagePath": "staticwebassets\\assets\\styles\\layout.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\assets\\styles\\main.css",
+      "PackagePath": "staticwebassets\\assets\\styles\\main.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\assets\\styles\\theme.css",
+      "PackagePath": "staticwebassets\\assets\\styles\\theme.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\core\\js\\api.service.js",
+      "PackagePath": "staticwebassets\\core\\js\\api.service.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\core\\js\\app.js",
+      "PackagePath": "staticwebassets\\core\\js\\app.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\core\\js\\auth.service.js",
+      "PackagePath": "staticwebassets\\core\\js\\auth.service.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\core\\js\\theme.service.js",
+      "PackagePath": "staticwebassets\\core\\js\\theme.service.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\core\\js\\toast.service.js",
+      "PackagePath": "staticwebassets\\core\\js\\toast.service.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\billing\\billing-admin.css",
+      "PackagePath": "staticwebassets\\modules\\admin\\billing\\billing-admin.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\billing\\billing-admin.js",
+      "PackagePath": "staticwebassets\\modules\\admin\\billing\\billing-admin.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\billing\\index.html",
+      "PackagePath": "staticwebassets\\modules\\admin\\billing\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\certificate\\certificate-admin.css",
+      "PackagePath": "staticwebassets\\modules\\admin\\certificate\\certificate-admin.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\certificate\\certificate-admin.js",
+      "PackagePath": "staticwebassets\\modules\\admin\\certificate\\certificate-admin.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\certificate\\index.html",
+      "PackagePath": "staticwebassets\\modules\\admin\\certificate\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\complaint\\complaint-admin.css",
+      "PackagePath": "staticwebassets\\modules\\admin\\complaint\\complaint-admin.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\complaint\\complaint-admin.js",
+      "PackagePath": "staticwebassets\\modules\\admin\\complaint\\complaint-admin.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\complaint\\index.html",
+      "PackagePath": "staticwebassets\\modules\\admin\\complaint\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\dashboard\\admin-dashboard.css",
+      "PackagePath": "staticwebassets\\modules\\admin\\dashboard\\admin-dashboard.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\dashboard\\admin-dashboard.js",
+      "PackagePath": "staticwebassets\\modules\\admin\\dashboard\\admin-dashboard.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\dashboard\\index.html",
+      "PackagePath": "staticwebassets\\modules\\admin\\dashboard\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\events\\events-admin.css",
+      "PackagePath": "staticwebassets\\modules\\admin\\events\\events-admin.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\events\\events-admin.js",
+      "PackagePath": "staticwebassets\\modules\\admin\\events\\events-admin.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\events\\index.html",
+      "PackagePath": "staticwebassets\\modules\\admin\\events\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\faculties\\faculties.css",
+      "PackagePath": "staticwebassets\\modules\\admin\\faculties\\faculties.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\faculties\\faculties.js",
+      "PackagePath": "staticwebassets\\modules\\admin\\faculties\\faculties.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\faculties\\index.html",
+      "PackagePath": "staticwebassets\\modules\\admin\\faculties\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\hostel\\hostel-admin.css",
+      "PackagePath": "staticwebassets\\modules\\admin\\hostel\\hostel-admin.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\hostel\\hostel-admin.js",
+      "PackagePath": "staticwebassets\\modules\\admin\\hostel\\hostel-admin.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\hostel\\index.html",
+      "PackagePath": "staticwebassets\\modules\\admin\\hostel\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\labbooking\\index.html",
+      "PackagePath": "staticwebassets\\modules\\admin\\labbooking\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\labbooking\\labbooking-admin.css",
+      "PackagePath": "staticwebassets\\modules\\admin\\labbooking\\labbooking-admin.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\labbooking\\labbooking-admin.js",
+      "PackagePath": "staticwebassets\\modules\\admin\\labbooking\\labbooking-admin.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\notifications\\index.html",
+      "PackagePath": "staticwebassets\\modules\\admin\\notifications\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\notifications\\notifications-admin.css",
+      "PackagePath": "staticwebassets\\modules\\admin\\notifications\\notifications-admin.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\notifications\\notifications-admin.js",
+      "PackagePath": "staticwebassets\\modules\\admin\\notifications\\notifications-admin.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\studentmaster\\index.html",
+      "PackagePath": "staticwebassets\\modules\\admin\\studentmaster\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\studentmaster\\studentmaster.css",
+      "PackagePath": "staticwebassets\\modules\\admin\\studentmaster\\studentmaster.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\studentmaster\\studentmaster.js",
+      "PackagePath": "staticwebassets\\modules\\admin\\studentmaster\\studentmaster.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\students\\index.html",
+      "PackagePath": "staticwebassets\\modules\\admin\\students\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\students\\students.css",
+      "PackagePath": "staticwebassets\\modules\\admin\\students\\students.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\admin\\students\\students.js",
+      "PackagePath": "staticwebassets\\modules\\admin\\students\\students.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\auth\\auth.css",
+      "PackagePath": "staticwebassets\\modules\\auth\\auth.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\auth\\login.html",
+      "PackagePath": "staticwebassets\\modules\\auth\\login.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\auth\\login.js",
+      "PackagePath": "staticwebassets\\modules\\auth\\login.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\auth\\register.html",
+      "PackagePath": "staticwebassets\\modules\\auth\\register.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\billing\\billing.css",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\billing\\billing.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\billing\\billing.js",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\billing\\billing.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\billing\\checkout.html",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\billing\\checkout.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\billing\\index.html",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\billing\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\certificate\\certificate.css",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\certificate\\certificate.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\certificate\\certificates.js",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\certificate\\certificates.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\certificate\\index.html",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\certificate\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\complaint\\complaint.css",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\complaint\\complaint.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\complaint\\complaints.js",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\complaint\\complaints.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\complaint\\index.html",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\complaint\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\dashboard\\dashboard.css",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\dashboard\\dashboard.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\dashboard\\dashboard.js",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\dashboard\\dashboard.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\dashboard\\index.html",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\dashboard\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\events\\events.css",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\events\\events.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\events\\events.js",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\events\\events.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\events\\index.html",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\events\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\hostel\\hostel.css",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\hostel\\hostel.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\hostel\\hostel.js",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\hostel\\hostel.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\hostel\\index.html",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\hostel\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\labbooking\\index.html",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\labbooking\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\labbooking\\labbooking.css",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\labbooking\\labbooking.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\labbooking\\labbooking.js",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\labbooking\\labbooking.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\notifications\\index.html",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\notifications\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\notifications\\notifications.css",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\notifications\\notifications.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student - Copy\\notifications\\notifications.js",
+      "PackagePath": "staticwebassets\\modules\\student - Copy\\notifications\\notifications.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\billing\\billing.css",
+      "PackagePath": "staticwebassets\\modules\\student\\billing\\billing.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\billing\\billing.js",
+      "PackagePath": "staticwebassets\\modules\\student\\billing\\billing.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\billing\\checkout.html",
+      "PackagePath": "staticwebassets\\modules\\student\\billing\\checkout.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\billing\\index.html",
+      "PackagePath": "staticwebassets\\modules\\student\\billing\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\certificate\\certificate.css",
+      "PackagePath": "staticwebassets\\modules\\student\\certificate\\certificate.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\certificate\\certificates.js",
+      "PackagePath": "staticwebassets\\modules\\student\\certificate\\certificates.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\certificate\\index.html",
+      "PackagePath": "staticwebassets\\modules\\student\\certificate\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\complaint\\complaint.css",
+      "PackagePath": "staticwebassets\\modules\\student\\complaint\\complaint.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\complaint\\complaints.js",
+      "PackagePath": "staticwebassets\\modules\\student\\complaint\\complaints.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\complaint\\index.html",
+      "PackagePath": "staticwebassets\\modules\\student\\complaint\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\dashboard\\dashboard.css",
+      "PackagePath": "staticwebassets\\modules\\student\\dashboard\\dashboard.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\dashboard\\dashboard.js",
+      "PackagePath": "staticwebassets\\modules\\student\\dashboard\\dashboard.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\dashboard\\index.html",
+      "PackagePath": "staticwebassets\\modules\\student\\dashboard\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\events\\events.css",
+      "PackagePath": "staticwebassets\\modules\\student\\events\\events.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\events\\events.js",
+      "PackagePath": "staticwebassets\\modules\\student\\events\\events.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\events\\index.html",
+      "PackagePath": "staticwebassets\\modules\\student\\events\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\hostel\\hostel.css",
+      "PackagePath": "staticwebassets\\modules\\student\\hostel\\hostel.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\hostel\\hostel.js",
+      "PackagePath": "staticwebassets\\modules\\student\\hostel\\hostel.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\hostel\\index.html",
+      "PackagePath": "staticwebassets\\modules\\student\\hostel\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\labbooking\\index.html",
+      "PackagePath": "staticwebassets\\modules\\student\\labbooking\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\labbooking\\labbooking.css",
+      "PackagePath": "staticwebassets\\modules\\student\\labbooking\\labbooking.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\labbooking\\labbooking.js",
+      "PackagePath": "staticwebassets\\modules\\student\\labbooking\\labbooking.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\notifications\\index.html",
+      "PackagePath": "staticwebassets\\modules\\student\\notifications\\index.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\notifications\\notifications.css",
+      "PackagePath": "staticwebassets\\modules\\student\\notifications\\notifications.css"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\modules\\student\\notifications\\notifications.js",
+      "PackagePath": "staticwebassets\\modules\\student\\notifications\\notifications.js"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\settings.json",
+      "PackagePath": "staticwebassets\\settings.json"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\shared\\footer.html",
+      "PackagePath": "staticwebassets\\shared\\footer.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\shared\\header.html",
+      "PackagePath": "staticwebassets\\shared\\header.html"
+    },
+    {
+      "Id": "Z:\\C# project - Anitgravity\\CampusServicesPortal\\wwwroot\\shared\\sidebar.html",
+      "PackagePath": "staticwebassets\\shared\\sidebar.html"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.CampusServicesPortal.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.CampusServicesPortal.props",
+      "PackagePath": "build\\CampusServicesPortal.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.CampusServicesPortal.props",
+      "PackagePath": "buildMultiTargeting\\CampusServicesPortal.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.CampusServicesPortal.props",
+      "PackagePath": "buildTransitive\\CampusServicesPortal.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

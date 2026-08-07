@@ -20,5 +20,7 @@ namespace CampusServicesPortal.Services.Interfaces
         // Tracking queries
         Task<ServiceResult<IEnumerable<HostelApplicationResponseDto>>> GetStudentApplicationsAsync(int studentId);
         Task<ServiceResult<IEnumerable<HostelApplicationResponseDto>>> GetAllPendingApplicationsAsync();
+
+        Task<ServiceResult<IEnumerable<HostelLookupResponseDto>>> GetAllActiveHostelsAsync();
     }
 }

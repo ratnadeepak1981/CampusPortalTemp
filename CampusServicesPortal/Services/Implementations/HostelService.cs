@@ -1,9 +1,10 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using CampusServicesPortal.DTOs.Requests.Hostel.Application;
 using CampusServicesPortal.DTOs.Responses.Hostel.Application;
+using CampusServicesPortal.DTOs.Requests.Nortifcation; // Maps cleanly to your CreateNotificationDto namespace
 using CampusServicesPortal.Models;
 using CampusServicesPortal.Repositories.Interfaces;
 using CampusServicesPortal.Services.Interfaces;
@@ -14,10 +15,13 @@ namespace CampusServicesPortal.Services.Implementations
     public class HostelService : IHostelService
     {
         private readonly IHostelRepository _hostelRepository;
+        // Injecting centralized notification service contract architecture layer [INDEX]
+        private readonly INotificationService _notificationService;
 
-        public HostelService(IHostelRepository hostelRepository)
+        public HostelService(IHostelRepository hostelRepository, INotificationService notificationService)
         {
             _hostelRepository = hostelRepository;
+            _notificationService = notificationService;
         }
 
         public async Task<ServiceResult<HostelApplicationResponseDto>> SubmitApplicationAsync(int studentId, SubmitHostelApplicationDto request)
@@ -31,7 +35,7 @@ namespace CampusServicesPortal.Services.Implementations
             var application = new HostelApplication
             {
                 StudentId = studentId,
-                PreferredHostelId = request.HostelId, // Maps request.HostelId to entity PreferredHostelId
+                PreferredHostelId = request.HostelId,
                 TermSemester = request.TermSemester,
                 SpecialRequirements = request.SpecialRequirements,
                 Status = "Pending"
@@ -43,7 +47,6 @@ namespace CampusServicesPortal.Services.Implementations
             var freshRecord = await _hostelRepository.GetApplicationByIdAsync(application.Id);
             return ServiceResult<HostelApplicationResponseDto>.Success(MapToResponseDto(freshRecord!), 201);
         }
-
 
         public async Task<ServiceResult<HostelApplicationResponseDto>> UpdateStatusAsync(int applicationId, UpdateHostelStatusDto request)
         {
@@ -60,15 +63,32 @@ namespace CampusServicesPortal.Services.Implementations
                 return ServiceResult<HostelApplicationResponseDto>.Failure("Invalid transaction state payload. Status parameter must be 'Approved' or 'Rejected'.", 400);
             }
 
+            // 1. Stage the application state modification vector in shared context tracking memory pool
             application.Status = incomingStatus;
 
-            // If rejected, clear out any room mappings previously staged
             if (incomingStatus == "Rejected")
             {
                 application.AssignedRoomId = null;
             }
 
+            // 2. AUTOMATED TRIGGER: Formulate and stage notification parameters inside the same pool cache [INDEX]
+            string notifType = incomingStatus == "Approved" ? "HostelApplicationApproved" : "HostelApplicationRejected";
+            string notifMessage = incomingStatus == "Approved"
+                ? "Your accommodation request for Hostel Alpha has been approved. Room assignment pending."
+                : "Your hostel allocation request was refused due to maximum room capacity thresholds being reached.";
+
+            // Dispatches alert staging over decoupled Notification Service pipeline [INDEX]
+            await _notificationService.SendInternalNotificationAsync(new CreateNotificationDto
+            {
+                StudentId = application.StudentId,
+                Type = notifType,
+                Message = notifMessage
+            });
+
+            // 3. ACID ATOMIC SCOPE RECONCILIATION FLUSH [INDEX]
+            // Commits both application state changes and notification rows inside one atomic transaction round-trip! [INDEX]
             await _hostelRepository.SaveChangesAsync();
+
             return ServiceResult<HostelApplicationResponseDto>.Success(MapToResponseDto(application), 200);
         }
 
@@ -80,7 +100,7 @@ namespace CampusServicesPortal.Services.Implementations
                 return ServiceResult<HostelApplicationResponseDto>.Failure("Hostel application profile record not found.", 404);
             }
 
-            // Rule #3: Reject assignment instantly if an admin has not moved the workflow to 'Approved' [PDF: 0.1.6, 0.1.18]
+            // Rule #3: Reject assignment instantly if an admin has not moved the workflow to 'Approved'
             if (application.Status != "Approved" && application.Status != "RoomAssigned")
             {
                 return ServiceResult<HostelApplicationResponseDto>.Failure("Transaction Aborted. A room cannot be assigned to an application until it is 'Approved'.", 400);
@@ -98,17 +118,27 @@ namespace CampusServicesPortal.Services.Implementations
                 return ServiceResult<HostelApplicationResponseDto>.Failure("Location Mismatch. The selected room does not reside within the preferred hostel facility.", 400);
             }
 
-            // Room Capacity Guard: Compute current load against architectural ceilings [PDF: 0.1.7]
+            // Room Capacity Guard: Compute current load against architectural ceilings
             int activeOccupants = await _hostelRepository.GetRoomCurrentOccupancyAsync(request.RoomId);
             if (activeOccupants >= room.MaxCapacity)
             {
                 return ServiceResult<HostelApplicationResponseDto>.Failure($"Allocation Denied. Room {room.RoomNumber} has reached its maximum physical capacity limit of {room.MaxCapacity}.", 409);
             }
 
-            // Finalize status to RoomAssigned state row properties
+            // 1. Stage status updates to RoomAssigned state row properties in shared memory pool
             application.AssignedRoomId = request.RoomId;
             application.Status = "RoomAssigned";
 
+            // 2. AUTOMATED TRIGGER: Stage distinct alert details tracking physical room codes [INDEX]
+            await _notificationService.SendInternalNotificationAsync(new CreateNotificationDto
+            {
+                StudentId = application.StudentId,
+                Type = "HostelRoomAssigned",
+                Message = $"Your dynamic accommodation keys have been verified. You are assigned to Room Number: {room.RoomNumber}."
+            });
+
+            // 3. ACID ATOMIC SCOPE RECONCILIATION FLUSH [INDEX]
+            // Persists both physical layout alterations and system bulletins concurrently to database context [INDEX]
             await _hostelRepository.SaveChangesAsync();
 
             // Fetch updated state graph to load fresh room details
@@ -118,7 +148,6 @@ namespace CampusServicesPortal.Services.Implementations
 
         public async Task<ServiceResult<IEnumerable<HostelApplicationResponseDto>>> GetStudentApplicationsAsync(int studentId)
         {
-            // Reuses repository patterns to fetch structural parameters
             var applications = await _hostelRepository.GetAllApplicationsAsync();
             var filtered = applications.Where(a => a.StudentId == studentId).Select(MapToResponseDto);
             return ServiceResult<IEnumerable<HostelApplicationResponseDto>>.Success(filtered, 200);
@@ -131,13 +160,31 @@ namespace CampusServicesPortal.Services.Implementations
             return ServiceResult<IEnumerable<HostelApplicationResponseDto>>.Success(pending, 200);
         }
 
+        public async Task<ServiceResult<IEnumerable<HostelLookupResponseDto>>> GetAllActiveHostelsAsync()
+        {
+            var masterList = await _hostelRepository.GetAllHostelsAsync();
+
+            var lookupDtos = masterList.Select(h => new HostelLookupResponseDto
+            {
+                Id = h.Id,
+                Name = h.Name,
+                Rooms = (h.Rooms ?? new List<Room>()).Select(r => new RoomLookupResponseDto
+                {
+                    Id = r.Id,
+                    RoomNumber = r.RoomNumber,
+                    MaxCapacity = r.MaxCapacity
+                }).ToList()
+            });
+
+            return ServiceResult<IEnumerable<HostelLookupResponseDto>>.Success(lookupDtos, 200);
+        }
+
         private static HostelApplicationResponseDto MapToResponseDto(HostelApplication app)
         {
             return new HostelApplicationResponseDto
             {
                 Id = app.Id,
                 StudentId = app.StudentId,
-                // Pulls from app.Student.FullName to match your exact entity definition
                 StudentName = app.Student?.FullName ?? "Unknown Student",
                 HostelName = app.PreferredHostel?.Name ?? "Unknown Building",
                 RoomNumber = app.AssignedRoom?.RoomNumber,
@@ -147,7 +194,5 @@ namespace CampusServicesPortal.Services.Implementations
                 CreatedAt = DateTime.UtcNow
             };
         }
-
-
     }
 }
